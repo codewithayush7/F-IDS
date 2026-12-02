@@ -25,7 +25,13 @@
         "titleBar.activeBackground": "#42b883",
         "titleBar.activeForeground": "#15202b",
         "titleBar.inactiveBackground": "#42b88399",
-        "titleBar.inactiveForeground": "#15202b99"
+        "titleBar.inactiveForeground": "#15202b99",
+        "activityBar.activeBorder": "#15202b",
+        "activityBarTop.activeBorder": "#15202b",
+        "statusBar.inactiveBackground": "#42b883"
     },
-    "peacock.color": "#42b883"
+    "peacock.color": "#42b883",
+    "jest.rootPath": "backend",
+    "jest.configPath": "backend/jest.config.js",
+    "typescript.tsdk": "backend/node_modules/typescript/lib"
 }

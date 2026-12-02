@@ -1,0 +1,12 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '5001';
+process.env.CLIENT_URL = 'http://localhost:3000';
+process.env.MONGO_URI = 'mongodb://localhost:27017/f_ids_test';
+process.env.REDIS_HOST = 'localhost';
+process.env.REDIS_PORT = '6379';
+process.env.REDIS_TLS = 'false';
+process.env.JWT_SECRET = 'valid_test_jwt_secret_with_sufficient_length_123';
+process.env.JWT_EXPIRES_IN = '1h';
+process.env.JWT_REFRESH_SECRET = 'valid_test_refresh_jwt_secret_with_sufficient_length_456';
+process.env.JWT_REFRESH_EXPIRES_IN = '1d';
+process.env.ML_SERVICE_URL = 'http://localhost:8000';
