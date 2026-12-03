@@ -60,6 +60,9 @@ Synthetic examples are intended for development and smoke testing,
 not production accuracy claims.
 
 Public datasets require dataset-specific adapters before use.
+See [DATASET_AND_FL_POLICY.md](docs/DATASET_AND_FL_POLICY.md) for the
+CSIC2010 vs. CICIDS2017 input paths, training-only fitting invariant,
+deduplication/group-splitting policy, and native label mappings.
 Federated aggregation belongs in the `federated/` module.
 AI-generated explanations belong in the `ai/` module.
 SHAP/LIME support is planned for a later phase.

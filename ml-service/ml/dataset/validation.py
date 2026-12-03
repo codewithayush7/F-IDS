@@ -4,6 +4,8 @@ from collections.abc import Sequence
 
 import pandas as pd
 
+from ml.dataset.deduplication import deduplicate_exact_rows, inspect_duplicates
+
 
 def validate_dataframe(
     frame: pd.DataFrame,
@@ -27,8 +29,8 @@ def validate_dataframe(
     result[label_column] = result[label_column].astype(str).str.strip()
     if (result[label_column] == "").any():
         raise ValueError("Dataset contains empty labels")
-    # Remove exact duplicate rows.
-    result = result.drop_duplicates().reset_index(drop=True)
+    # Remove exact duplicate rows safely (handling dict/list columns such as headers).
+    result, _ = deduplicate_exact_rows(result)
     return result
 
 
@@ -40,11 +42,12 @@ def dataset_summary(
     if label_column not in frame.columns:
         raise ValueError(f"Missing label column: {label_column}")
     counts = frame[label_column].value_counts(dropna=False).to_dict()
+    dup_info = inspect_duplicates(frame, label_column=label_column)
     return {
-        "rows": int(len(frame)),
-        "columns": int(len(frame.columns)),
+        "rows": len(frame),
+        "columns": len(frame.columns),
         "missing_cells": int(frame.isna().sum().sum()),
-        "duplicate_rows": int(frame.duplicated().sum()),
+        "duplicate_rows": dup_info["exact_duplicate_rows"],
         "class_counts": {
             str(label): int(count)
             for label, count in counts.items()
