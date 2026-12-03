@@ -1,0 +1,15 @@
+# Isolated virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw and processed large binary datasets (tracked via JSON manifests in datasets/manifests/)
+datasets/raw/
+datasets/processed/
+
+# Large trained model binaries (metrics/metadata JSONs remain tracked)
+results/**/*.pt
+results/**/*.pth
+results/**/*.joblib
+results/**/*.pkl

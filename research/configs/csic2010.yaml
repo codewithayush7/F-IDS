@@ -1,0 +1,72 @@
+track_name: csic2010_binary
+dataset_id: csic_2010_http
+dataset_manifest: datasets/manifests/csic2010_manifest.json
+split_manifest: datasets/manifests/splits/csic2010_binary_split_manifest.json
+parquet_path: datasets/processed/csic2010_features.parquet
+splits_dir: datasets/processed/splits
+label_col: fids_label
+feature_cols:
+  - url_length
+  - query_parameter_count
+  - special_character_count
+  - sql_keyword_score
+  - payload_entropy
+  - http_method_code
+  - ua_anomaly
+  - body_length
+  - has_script_tag
+  - has_sql_operator_pattern
+excluded_features:
+  - ip_request_rate
+  - failed_login_count
+seeds: [42, 123, 456, 789, 1024]
+
+# Selected strictly from seed-42 validation study (test_sets_touched=false):
+# - RF class_weight=None, max_depth=16 achieved best val_f1_macro=0.8162 (vs 0.5745 balanced)
+# - MLP use_class_weights=false, lr=0.001 achieved best val_f1_macro=0.7622 (vs 0.3994 weighted)
+centralized:
+  models:
+    - majority
+    - logistic_regression
+    - random_forest
+    - torch_mlp
+  lr_solver: lbfgs
+  lr_max_iter: 500
+  lr_tol: 0.0001
+  lr_class_weight: null
+  rf_class_weight: null
+  rf_n_estimators: 100
+  rf_max_depth: 16
+  hidden_dims: [128, 64]
+  dropout: 0.1
+  torch_epochs: 15
+  batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0001
+  use_class_weights: false
+  max_weight_cap: null
+
+federated:
+  num_clients: 5
+  num_rounds: 20
+  local_epochs: 1
+  hidden_dims: [128, 64]
+  dropout: 0.1
+  batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0001
+  use_class_weights: false
+  max_weight_cap: null
+  local_only_models:
+    - logistic_regression
+    - random_forest
+    - torch_mlp
+  partitions:
+    - name: iid
+      strategy: iid
+    - name: dirichlet_0.5
+      strategy: dirichlet
+      alpha: 0.5
+    - name: dirichlet_0.1
+      strategy: dirichlet
+      alpha: 0.1

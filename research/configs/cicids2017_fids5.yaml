@@ -1,0 +1,63 @@
+track_name: cicids2017_fids5
+dataset_id: cicids_2017
+dataset_manifest: datasets/manifests/cicids2017_manifest.json
+split_manifest: datasets/manifests/splits/cicids2017_fids5_split_manifest.json
+parquet_path: datasets/processed/cicids2017_features.parquet
+splits_dir: datasets/processed/splits
+label_col: fids_label
+metadata_cols:
+  - source_file
+  - native_label
+  - fids_label
+  - feature_hash
+seeds: [42, 123, 456, 789, 1024]
+
+# Selected strictly from seed-42 validation study (test_sets_touched=false):
+# - lbfgs(max_iter=300, tol=0.001) converged cleanly in 6.23s on 200k subset (saga failed to converge)
+# - MLP max_weight_cap=200.0, lr=0.001 achieved best val_f1_macro=0.5935 (vs 0.5463 uncapped)
+centralized:
+  models:
+    - majority
+    - logistic_regression
+    - random_forest
+    - torch_mlp
+  lr_solver: lbfgs
+  lr_max_iter: 300
+  lr_tol: 0.001
+  lr_class_weight: balanced
+  rf_class_weight: balanced
+  rf_n_estimators: 100
+  rf_max_depth: 24
+  hidden_dims: [128, 64]
+  dropout: 0.1
+  torch_epochs: 10
+  batch_size: 2048
+  lr: 0.001
+  weight_decay: 0.0001
+  use_class_weights: true
+  max_weight_cap: 200.0
+
+federated:
+  num_clients: 5
+  num_rounds: 20
+  local_epochs: 1
+  hidden_dims: [128, 64]
+  dropout: 0.1
+  batch_size: 2048
+  lr: 0.001
+  weight_decay: 0.0001
+  use_class_weights: true
+  max_weight_cap: 200.0
+  local_only_models:
+    - logistic_regression
+    - random_forest
+    - torch_mlp
+  partitions:
+    - name: iid
+      strategy: iid
+    - name: dirichlet_0.5
+      strategy: dirichlet
+      alpha: 0.5
+    - name: dirichlet_0.1
+      strategy: dirichlet
+      alpha: 0.1

@@ -1,0 +1,2998 @@
+{
+  "is_smoke_test": true,
+  "note": "One-seed, one-round verification smoke test only; NOT final research results.",
+  "track_name": "cicids2017_fids5",
+  "seed": 42,
+  "subsample_cap_applied": 150000,
+  "class_names": [
+    "Brute Force",
+    "Normal",
+    "Other/Anomaly",
+    "SQL Injection",
+    "XSS"
+  ],
+  "feature_count": 78,
+  "generated_at_utc": "2026-12-03T14:38:14.684146+00:00",
+  "centralized": {
+    "train_sanitization_stats": {
+      "inf_values_converted": 252,
+      "inf_rows_affected": 174,
+      "nan_values_initial": 96,
+      "nan_rows_initial": 96,
+      "total_nan_values_after_conversion": 348,
+      "total_rows_requiring_imputation": 174
+    },
+    "val_sanitization_stats": {
+      "inf_values_converted": 283,
+      "inf_rows_affected": 164,
+      "nan_values_initial": 45,
+      "nan_rows_initial": 45,
+      "total_nan_values_after_conversion": 328,
+      "total_rows_requiring_imputation": 164
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 646,
+      "inf_rows_affected": 356,
+      "nan_values_initial": 66,
+      "nan_rows_initial": 66,
+      "total_nan_values_after_conversion": 712,
+      "total_rows_requiring_imputation": 356
+    },
+    "models": {
+      "majority": {
+        "regime": "centralized",
+        "model": "majority",
+        "train_seconds": 0.007993799983523786,
+        "val_metrics": {
+          "num_samples": 283073,
+          "accuracy": 0.8028211804022284,
+          "precision_macro": 0.16056423608044568,
+          "recall_macro": 0.2,
+          "f1_macro": 0.17812552662003017,
+          "precision_weighted": 0.6445218477024273,
+          "recall_weighted": 0.8028211804022284,
+          "f1_weighted": 0.715014727704306,
+          "roc_auc_macro": 0.5,
+          "pr_auc_macro": 0.2,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1534
+            },
+            "Normal": {
+              "precision": 0.8028211804022284,
+              "recall": 1.0,
+              "f1": 0.8906276331001509,
+              "support": 227257
+            },
+            "Other/Anomaly": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 54215
+            },
+            "SQL Injection": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "XSS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 65
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              1534,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              227257,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              54215,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              65,
+              0,
+              0,
+              0
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 566147,
+          "accuracy": 0.8028480235698502,
+          "precision_macro": 0.16056960471397003,
+          "recall_macro": 0.2,
+          "f1_macro": 0.1781288301784012,
+          "precision_weighted": 0.6445649489500148,
+          "recall_weighted": 0.8028480235698502,
+          "f1_weighted": 0.7150518962476945,
+          "roc_auc_macro": 0.5,
+          "pr_auc_macro": 0.19999999999999998,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 3067
+            },
+            "Normal": {
+              "precision": 0.8028480235698502,
+              "recall": 1.0,
+              "f1": 0.890644150892006,
+              "support": 454530
+            },
+            "Other/Anomaly": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 108415
+            },
+            "SQL Injection": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "XSS": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 131
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              3067,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              454530,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              108415,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              131,
+              0,
+              0,
+              0
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.013499986380338669,
+          "p95_ms": 0.023114948999136683,
+          "p99_ms": 0.028419983573257906,
+          "mean_ms": 0.014844000688754022,
+          "batch_size": 1024,
+          "batch_total_ms": 0.036400044336915016,
+          "batch_throughput_samples_per_sec": 28131833.86596903
+        }
+      },
+      "logistic_regression": {
+        "regime": "centralized",
+        "model": "logistic_regression",
+        "train_seconds": 17.342047999962233,
+        "val_metrics": {
+          "num_samples": 283073,
+          "accuracy": 0.908543026003893,
+          "precision_macro": 0.41151377347931195,
+          "recall_macro": 0.9381719586147804,
+          "f1_macro": 0.4510334874784032,
+          "precision_weighted": 0.9485731093152816,
+          "recall_weighted": 0.908543026003893,
+          "f1_weighted": 0.9233613584396063,
+          "roc_auc_macro": 0.9894575633551496,
+          "pr_auc_macro": 0.5416472061658812,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.25726059654631084,
+              "recall": 0.8546284224250326,
+              "f1": 0.39547511312217193,
+              "support": 1534
+            },
+            "Normal": {
+              "precision": 0.9939536955893801,
+              "recall": 0.8933586204165328,
+              "f1": 0.940975263838485,
+              "support": 227257
+            },
+            "Other/Anomaly": {
+              "precision": 0.7790486591791254,
+              "recall": 0.9736419810015678,
+              "f1": 0.8655429114878824,
+              "support": 54215
+            },
+            "SQL Injection": {
+              "precision": 0.0005543237250554324,
+              "recall": 1.0,
+              "f1": 0.00110803324099723,
+              "support": 2
+            },
+            "XSS": {
+              "precision": 0.0267515923566879,
+              "recall": 0.9692307692307692,
+              "f1": 0.05206611570247934,
+              "support": 65
+            }
+          },
+          "confusion_matrix": [
+            [
+              1311,
+              3,
+              1,
+              30,
+              189
+            ],
+            [
+              3780,
+              203022,
+              14969,
+              3449,
+              2037
+            ],
+            [
+              5,
+              1232,
+              52786,
+              126,
+              66
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              63
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 566147,
+          "accuracy": 0.9068545801708744,
+          "precision_macro": 0.408611227559469,
+          "recall_macro": 0.9224630201286523,
+          "f1_macro": 0.44697598862349447,
+          "precision_weighted": 0.947601181533038,
+          "recall_weighted": 0.9068545801708744,
+          "f1_weighted": 0.9219646276767557,
+          "roc_auc_macro": 0.9855457643661449,
+          "pr_auc_macro": 0.5358082600943417,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.24689655172413794,
+              "recall": 0.8170850994457124,
+              "f1": 0.3792085949912991,
+              "support": 3067
+            },
+            "Normal": {
+              "precision": 0.9937492186523316,
+              "recall": 0.8919081248762458,
+              "f1": 0.9400785410427385,
+              "support": 454530
+            },
+            "Other/Anomaly": {
+              "precision": 0.7750956163577523,
+              "recall": 0.9720241663976387,
+              "f1": 0.8624613810741688,
+              "support": 108415
+            },
+            "SQL Injection": {
+              "precision": 0.0005309969467675561,
+              "recall": 1.0,
+              "f1": 0.0010614302772986599,
+              "support": 4
+            },
+            "XSS": {
+              "precision": 0.026783754116355654,
+              "recall": 0.9312977099236641,
+              "f1": 0.052069995731967564,
+              "support": 131
+            }
+          },
+          "confusion_matrix": [
+            [
+              2506,
+              4,
+              12,
+              204,
+              341
+            ],
+            [
+              7604,
+              405399,
+              30563,
+              7042,
+              3922
+            ],
+            [
+              40,
+              2544,
+              105382,
+              279,
+              170
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              2,
+              3,
+              4,
+              122
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.09640003554522991,
+          "p95_ms": 0.13339507859200234,
+          "p99_ms": 0.16565709607675666,
+          "mean_ms": 0.10347899864427745,
+          "batch_size": 1024,
+          "batch_total_ms": 0.8859999943524599,
+          "batch_throughput_samples_per_sec": 1155756.2150419634
+        }
+      },
+      "random_forest": {
+        "regime": "centralized",
+        "model": "random_forest",
+        "train_seconds": 1.9887292000930756,
+        "val_metrics": {
+          "num_samples": 283073,
+          "accuracy": 0.9979333952725975,
+          "precision_macro": 0.6846950126192313,
+          "recall_macro": 0.8233095675328416,
+          "f1_macro": 0.7180488128876367,
+          "precision_weighted": 0.9982015728723997,
+          "recall_weighted": 0.9979333952725975,
+          "f1_weighted": 0.9980373500804579,
+          "roc_auc_macro": 0.9965164904868299,
+          "pr_auc_macro": 0.7675873742614331,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.9866197183098592,
+              "recall": 0.9132985658409387,
+              "f1": 0.9485443466486121,
+              "support": 1534
+            },
+            "Normal": {
+              "precision": 0.9991065494764731,
+              "recall": 0.998895523570231,
+              "f1": 0.9990010253792363,
+              "support": 227257
+            },
+            "Other/Anomaly": {
+              "precision": 0.9956330268467506,
+              "recall": 0.9966614405607305,
+              "f1": 0.9961469682724038,
+              "support": 54215
+            },
+            "SQL Injection": {
+              "precision": 0.16666666666666666,
+              "recall": 0.5,
+              "f1": 0.25,
+              "support": 2
+            },
+            "XSS": {
+              "precision": 0.2754491017964072,
+              "recall": 0.7076923076923077,
+              "f1": 0.39655172413793105,
+              "support": 65
+            }
+          },
+          "confusion_matrix": [
+            [
+              1401,
+              21,
+              0,
+              5,
+              107
+            ],
+            [
+              2,
+              227006,
+              236,
+              0,
+              13
+            ],
+            [
+              0,
+              180,
+              54034,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              17,
+              1,
+              1,
+              0,
+              46
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 566147,
+          "accuracy": 0.9976825806725108,
+          "precision_macro": 0.691664448569996,
+          "recall_macro": 0.8744900109132588,
+          "f1_macro": 0.7305735613631017,
+          "precision_weighted": 0.9979211281163174,
+          "recall_weighted": 0.9976825806725108,
+          "f1_weighted": 0.9977739445512863,
+          "roc_auc_macro": 0.9918386389026926,
+          "pr_auc_macro": 0.741027927947637,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.9891075193253689,
+              "recall": 0.9178350179328334,
+              "f1": 0.9521393539658379,
+              "support": 3067
+            },
+            "Normal": {
+              "precision": 0.9989415218319374,
+              "recall": 0.9987129562405122,
+              "f1": 0.9988272259603325,
+              "support": 454530
+            },
+            "Other/Anomaly": {
+              "precision": 0.9947672436824602,
+              "recall": 0.9959784162708112,
+              "f1": 0.9953724615370434,
+              "support": 108415
+            },
+            "SQL Injection": {
+              "precision": 0.17647058823529413,
+              "recall": 0.75,
+              "f1": 0.2857142857142857,
+              "support": 4
+            },
+            "XSS": {
+              "precision": 0.2990353697749196,
+              "recall": 0.7099236641221374,
+              "f1": 0.42081447963800905,
+              "support": 131
+            }
+          },
+          "confusion_matrix": [
+            [
+              2815,
+              37,
+              2,
+              10,
+              203
+            ],
+            [
+              5,
+              453945,
+              564,
+              2,
+              14
+            ],
+            [
+              2,
+              431,
+              107979,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              24,
+              13,
+              1,
+              0,
+              93
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 16.690799966454506,
+          "p95_ms": 18.82867505773902,
+          "p99_ms": 20.248259976506226,
+          "mean_ms": 16.959255497786216,
+          "batch_size": 1024,
+          "batch_total_ms": 16.492599970661104,
+          "batch_throughput_samples_per_sec": 62088.45190094992
+        }
+      },
+      "torch_mlp": {
+        "regime": "centralized",
+        "model": "torch_mlp",
+        "device": "cuda",
+        "epochs": 2,
+        "model_payload_bytes": 76308,
+        "train_seconds": 7.185524399974383,
+        "epoch_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.4446876188337652,
+            "val_accuracy": 0.9177526645070353,
+            "val_f1_macro": 0.41301531806161196
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.20192367479219137,
+            "val_accuracy": 0.9426967601996659,
+            "val_f1_macro": 0.46844225946509993
+          }
+        ],
+        "val_metrics": {
+          "num_samples": 283073,
+          "accuracy": 0.9426967601996659,
+          "precision_macro": 0.4270287209130023,
+          "recall_macro": 0.744821728832018,
+          "f1_macro": 0.46844225946509993,
+          "precision_weighted": 0.9617663044639044,
+          "recall_weighted": 0.9426967601996659,
+          "f1_weighted": 0.9495587240850328,
+          "roc_auc_macro": 0.9925015082725063,
+          "pr_auc_macro": 0.5804823030713061,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.2546111428028142,
+              "recall": 0.8728813559322034,
+              "f1": 0.39422935374650375,
+              "support": 1534
+            },
+            "Normal": {
+              "precision": 0.9944712326201957,
+              "recall": 0.9347522848581122,
+              "f1": 0.9636874612978518,
+              "support": 227257
+            },
+            "Other/Anomaly": {
+              "precision": 0.8458237621235324,
+              "recall": 0.9780134649082357,
+              "f1": 0.9071281318700118,
+              "support": 54215
+            },
+            "SQL Injection": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "XSS": {
+              "precision": 0.040237467018469655,
+              "recall": 0.9384615384615385,
+              "f1": 0.07716635041113219,
+              "support": 65
+            }
+          },
+          "confusion_matrix": [
+            [
+              1339,
+              5,
+              1,
+              0,
+              189
+            ],
+            [
+              3902,
+              212429,
+              9663,
+              0,
+              1263
+            ],
+            [
+              15,
+              1174,
+              53023,
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              61
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 566147,
+          "accuracy": 0.9427569164898869,
+          "precision_macro": 0.4268713823017893,
+          "recall_macro": 0.7446604264675643,
+          "f1_macro": 0.46856023543931,
+          "precision_weighted": 0.9618620306544887,
+          "recall_weighted": 0.9427569164898869,
+          "f1_weighted": 0.9496211954396967,
+          "roc_auc_macro": 0.9902102020169495,
+          "pr_auc_macro": 0.5761626976737824,
+          "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+          "per_class": {
+            "Brute Force": {
+              "precision": 0.25142164631304187,
+              "recall": 0.8793609390283664,
+              "f1": 0.39103958242714226,
+              "support": 3067
+            },
+            "Normal": {
+              "precision": 0.9945114872582246,
+              "recall": 0.9348359844234704,
+              "f1": 0.9637508420410394,
+              "support": 454530
+            },
+            "Other/Anomaly": {
+              "precision": 0.8462238471178946,
+              "recall": 0.9778074989623207,
+              "f1": 0.907269521755503,
+              "support": 108415
+            },
+            "SQL Injection": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "XSS": {
+              "precision": 0.04219993081978554,
+              "recall": 0.9312977099236641,
+              "f1": 0.08074123097286565,
+              "support": 131
+            }
+          },
+          "confusion_matrix": [
+            [
+              2697,
+              15,
+              14,
+              0,
+              341
+            ],
+            [
+              7954,
+              424911,
+              19245,
+              0,
+              2420
+            ],
+            [
+              74,
+              2324,
+              106009,
+              0,
+              8
+            ],
+            [
+              0,
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              4,
+              0,
+              122
+            ]
+          ],
+          "class_names": [
+            "Brute Force",
+            "Normal",
+            "Other/Anomaly",
+            "SQL Injection",
+            "XSS"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.48904999857768416,
+          "p95_ms": 1.0394699813332402,
+          "p99_ms": 1.4653509750496587,
+          "mean_ms": 0.5874670029152185,
+          "batch_size": 1024,
+          "batch_total_ms": 1.1548000620678067,
+          "batch_throughput_samples_per_sec": 886733.5858697534
+        }
+      }
+    }
+  },
+  "local_only_iid": {
+    "partition_strategy": "iid",
+    "dirichlet_alpha": null,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 30004,
+        "class_counts": {
+          "Normal": 24093,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 30003,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 30003,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 30002,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 162,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 30001,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 162,
+          "XSS": 6,
+          "SQL Injection": 3
+        }
+      }
+    ],
+    "models": {
+      "logistic_regression": {
+        "regime": "local_only",
+        "model": "logistic_regression",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.922566753864279,
+        "std_accuracy": 0.013173056975060075,
+        "mean_f1_macro": 0.463346787153531,
+        "std_f1_macro": 0.02852960389578294,
+        "mean_f1_weighted": 0.9343020413712091,
+        "std_f1_weighted": 0.009329753354283665,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 30004,
+            "local_classes_seen": 5,
+            "train_seconds": 1.6184145000297576,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9331710668783902,
+              "precision_macro": 0.42277313094793245,
+              "recall_macro": 0.9316247632518426,
+              "f1_macro": 0.46091758129251403,
+              "precision_weighted": 0.9565212409889778,
+              "recall_weighted": 0.9331710668783902,
+              "f1_weighted": 0.9422943565830322,
+              "roc_auc_macro": 0.9891286655575267,
+              "pr_auc_macro": 0.5192897183311318,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.25699492183610473,
+                  "recall": 0.8415389631561787,
+                  "f1": 0.3937452326468345,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9904204214075406,
+                  "recall": 0.9280487536576244,
+                  "f1": 0.9582206997442176,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8353443071598181,
+                  "recall": 0.9572383895217451,
+                  "f1": 0.892147001934236,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.002318840579710145,
+                  "recall": 1.0,
+                  "f1": 0.004626951995373048,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.02878716375648891,
+                  "recall": 0.9312977099236641,
+                  "f1": 0.055848020141908906,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2581,
+                  18,
+                  12,
+                  115,
+                  341
+                ],
+                [
+                  7343,
+                  421826,
+                  20441,
+                  1293,
+                  3627
+                ],
+                [
+                  119,
+                  4060,
+                  103779,
+                  309,
+                  148
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  4,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  3,
+                  4,
+                  122
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 1.556722900015302,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9276460000671204,
+              "precision_macro": 0.4192779560513106,
+              "recall_macro": 0.8303187547509552,
+              "f1_macro": 0.4569073673338355,
+              "precision_weighted": 0.952372044774553,
+              "recall_weighted": 0.9276460000671204,
+              "f1_weighted": 0.9374760318164588,
+              "roc_auc_macro": 0.9847318532701165,
+              "pr_auc_macro": 0.43445235284883915,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.24770120390558348,
+                  "recall": 0.8519726116726443,
+                  "f1": 0.383813160987074,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9867847411444142,
+                  "recall": 0.9242382240996194,
+                  "f1": 0.9544879295654644,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8291787846628699,
+                  "recall": 0.944085228058848,
+                  "f1": 0.8829090720884695,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0007627765064836003,
+                  "recall": 0.5,
+                  "f1": 0.0015232292460015233,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.03196227403720199,
+                  "recall": 0.9312977099236641,
+                  "f1": 0.06180344478216818,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2613,
+                  7,
+                  11,
+                  95,
+                  341
+                ],
+                [
+                  7862,
+                  420094,
+                  21071,
+                  2297,
+                  3206
+                ],
+                [
+                  74,
+                  5614,
+                  102353,
+                  226,
+                  148
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  4,
+                  3,
+                  2,
+                  122
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 1.7297166000353172,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.8965639666023135,
+              "precision_macro": 0.3863876466535595,
+              "recall_macro": 0.9234821327794425,
+              "f1_macro": 0.41500189986019304,
+              "precision_weighted": 0.9478795091161053,
+              "recall_weighted": 0.8965639666023135,
+              "f1_weighted": 0.9159815702236396,
+              "roc_auc_macro": 0.9839993158744148,
+              "pr_auc_macro": 0.47896185575219025,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.13572146674427218,
+                  "recall": 0.8363221388979458,
+                  "f1": 0.23354274788309204,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9935492531302902,
+                  "recall": 0.8793346973797109,
+                  "f1": 0.932959387681502,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.7805391931391605,
+                  "recall": 0.9704561176958908,
+                  "f1": 0.8651982451307312,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0009035464196973119,
+                  "recall": 1.0,
+                  "f1": 0.0018054615211013315,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.021224773834377174,
+                  "recall": 0.9312977099236641,
+                  "f1": 0.04150365708453819,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2565,
+                  9,
+                  6,
+                  122,
+                  365
+                ],
+                [
+                  16292,
+                  399684,
+                  29573,
+                  3874,
+                  5107
+                ],
+                [
+                  42,
+                  2585,
+                  105212,
+                  422,
+                  154
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  4,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  3,
+                  5,
+                  122
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 30002,
+            "local_classes_seen": 5,
+            "train_seconds": 1.478280600043945,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9276601306727758,
+              "precision_macro": 0.45903769895868685,
+              "recall_macro": 0.9293648371363897,
+              "f1_macro": 0.496873053916001,
+              "precision_weighted": 0.9525415030630894,
+              "recall_weighted": 0.9276601306727758,
+              "f1_weighted": 0.9380195973621694,
+              "roc_auc_macro": 0.9880533453544565,
+              "pr_auc_macro": 0.5164466565999862,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.45598313125988404,
+                  "recall": 0.8461036843821323,
+                  "f1": 0.5926010504681434,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9872401544909813,
+                  "recall": 0.9239632147493014,
+                  "f1": 0.954554184608496,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8222657190072037,
+                  "recall": 0.9454595766268505,
+                  "f1": 0.8795699201537716,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0006449532408900354,
+                  "recall": 1.0,
+                  "f1": 0.0012890750886239124,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.029054536794474874,
+                  "recall": 0.9312977099236641,
+                  "f1": 0.05635103926096998,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2595,
+                  3,
+                  12,
+                  116,
+                  341
+                ],
+                [
+                  3054,
+                  419969,
+                  22141,
+                  5778,
+                  3588
+                ],
+                [
+                  40,
+                  5425,
+                  102502,
+                  300,
+                  148
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  4,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  3,
+                  4,
+                  122
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 30001,
+            "local_classes_seen": 5,
+            "train_seconds": 1.4667770999949425,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9277926051007954,
+              "precision_macro": 0.4492648308455428,
+              "recall_macro": 0.7725572365964326,
+              "f1_macro": 0.48703403336511136,
+              "precision_weighted": 0.9519556124804465,
+              "recall_weighted": 0.9277926051007954,
+              "f1_weighted": 0.9377386508707463,
+              "roc_auc_macro": 0.9805043719505034,
+              "pr_auc_macro": 0.5224669094475978,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.4078688524590164,
+                  "recall": 0.8112161721552005,
+                  "f1": 0.5428166248500055,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9871023074392594,
+                  "recall": 0.9242316238752117,
+                  "f1": 0.9546329436093216,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8211440694928145,
+                  "recall": 0.9460406770280865,
+                  "f1": 0.8791788102177267,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0001818512456810329,
+                  "recall": 0.25,
+                  "f1": 0.00036343812465927677,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.030027073590942654,
+                  "recall": 0.9312977099236641,
+                  "f1": 0.058178350023843584,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2488,
+                  25,
+                  11,
+                  202,
+                  341
+                ],
+                [
+                  3566,
+                  420091,
+                  22326,
+                  5095,
+                  3452
+                ],
+                [
+                  44,
+                  5459,
+                  102565,
+                  199,
+                  148
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  3,
+                  2,
+                  122
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          }
+        ]
+      },
+      "random_forest": {
+        "regime": "local_only",
+        "model": "random_forest",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.9966891990949348,
+        "std_accuracy": 0.00019434271002463969,
+        "mean_f1_macro": 0.6750321046993625,
+        "std_f1_macro": 0.030001080711470555,
+        "mean_f1_weighted": 0.9967074120984588,
+        "std_f1_weighted": 0.00017769550999668547,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 30004,
+            "local_classes_seen": 5,
+            "train_seconds": 0.29490619990974665,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.99675172702496,
+              "precision_macro": 0.6853786009091658,
+              "recall_macro": 0.6983768388004709,
+              "f1_macro": 0.6851612484058471,
+              "precision_weighted": 0.9967475133634058,
+              "recall_weighted": 0.99675172702496,
+              "f1_weighted": 0.9967429100132351,
+              "roc_auc_macro": 0.979314175479255,
+              "pr_auc_macro": 0.6836209582703914,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.9811056682995102,
+                  "recall": 0.9142484512552983,
+                  "f1": 0.9464978902953587,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9979370560161869,
+                  "recall": 0.9982883418036214,
+                  "f1": 0.9981126680011438,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.9930115705527128,
+                  "recall": 0.9934695383480145,
+                  "f1": 0.9932405016599041,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.1,
+                  "recall": 0.25,
+                  "f1": 0.14285714285714285,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.3548387096774194,
+                  "recall": 0.33587786259541985,
+                  "f1": 0.34509803921568627,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2804,
+                  178,
+                  3,
+                  9,
+                  73
+                ],
+                [
+                  17,
+                  453752,
+                  754,
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  707,
+                  107707,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  36,
+                  51,
+                  0,
+                  0,
+                  44
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 0.2861967000644654,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.996700503579459,
+              "precision_macro": 0.7560891595661189,
+              "recall_macro": 0.7340415217013783,
+              "f1_macro": 0.7293238433753608,
+              "precision_weighted": 0.9968278644448495,
+              "recall_weighted": 0.996700503579459,
+              "f1_weighted": 0.9967416735493078,
+              "roc_auc_macro": 0.9656638392816269,
+              "pr_auc_macro": 0.6815507539198756,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.993840579710145,
+                  "recall": 0.8943593087707857,
+                  "f1": 0.9414793204050111,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.997880205206691,
+                  "recall": 0.9983873451697358,
+                  "f1": 0.9981337107702595,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.993366363124729,
+                  "recall": 0.9931098095282018,
+                  "f1": 0.993238069759504,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.5,
+                  "recall": 0.25,
+                  "f1": 0.3333333333333333,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.29535864978902954,
+                  "recall": 0.5343511450381679,
+                  "f1": 0.3804347826086957,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2743,
+                  173,
+                  0,
+                  1,
+                  150
+                ],
+                [
+                  1,
+                  453797,
+                  715,
+                  0,
+                  17
+                ],
+                [
+                  2,
+                  745,
+                  107668,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  14,
+                  44,
+                  3,
+                  0,
+                  70
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 0.28913450008258224,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9966457474825443,
+              "precision_macro": 0.6448807140803453,
+              "recall_macro": 0.6513404856145772,
+              "f1_macro": 0.647126151114063,
+              "precision_weighted": 0.9966797037373456,
+              "recall_weighted": 0.9966457474825443,
+              "f1_weighted": 0.9966591594729586,
+              "roc_auc_macro": 0.9922994839122901,
+              "pr_auc_macro": 0.6541605146568407,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.9635558583106267,
+                  "recall": 0.922399739158787,
+                  "f1": 0.9425287356321839,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.997877922254988,
+                  "recall": 0.9983455437484875,
+                  "f1": 0.9981116782308503,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.9935087119918005,
+                  "recall": 0.9924456947839321,
+                  "f1": 0.9929769188884889,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.2694610778443114,
+                  "recall": 0.3435114503816794,
+                  "f1": 0.30201342281879195,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2829,
+                  120,
+                  2,
+                  2,
+                  114
+                ],
+                [
+                  44,
+                  453778,
+                  701,
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  817,
+                  107596,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  62,
+                  24,
+                  0,
+                  0,
+                  45
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 30002,
+            "local_classes_seen": 5,
+            "train_seconds": 0.5943654000293463,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9969760503897398,
+              "precision_macro": 0.65768425834406,
+              "recall_macro": 0.652874026312795,
+              "f1_macro": 0.6552384891762484,
+              "precision_weighted": 0.9969724981726259,
+              "recall_weighted": 0.9969760503897398,
+              "f1_weighted": 0.9969731410393984,
+              "roc_auc_macro": 0.9921967249979856,
+              "pr_auc_macro": 0.6678542931304864,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.9714765100671141,
+                  "recall": 0.9439191392239974,
+                  "f1": 0.9574995865718539,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9983278254249743,
+                  "recall": 0.9982575407563857,
+                  "f1": 0.9982926818535842,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.9928593804706359,
+                  "recall": 0.9939491767744316,
+                  "f1": 0.9934039797371732,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.32575757575757575,
+                  "recall": 0.3282442748091603,
+                  "f1": 0.3269961977186312,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2895,
+                  86,
+                  0,
+                  3,
+                  83
+                ],
+                [
+                  13,
+                  453738,
+                  773,
+                  0,
+                  6
+                ],
+                [
+                  4,
+                  652,
+                  107759,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  68,
+                  19,
+                  1,
+                  0,
+                  43
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 30001,
+            "local_classes_seen": 5,
+            "train_seconds": 0.2877705000573769,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9963719669979705,
+              "precision_macro": 0.650326738704025,
+              "recall_macro": 0.6833971565548069,
+              "f1_macro": 0.6583107914252925,
+              "precision_weighted": 0.9965113472226037,
+              "recall_weighted": 0.9963719669979705,
+              "f1_weighted": 0.9964201764173942,
+              "roc_auc_macro": 0.9730453882813761,
+              "pr_auc_macro": 0.630882355970445,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.9834651329978433,
+                  "recall": 0.8920769481578089,
+                  "f1": 0.9355445375277825,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9977349046790712,
+                  "recall": 0.9981673376894814,
+                  "f1": 0.9979510743387183,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.9926558780654328,
+                  "recall": 0.9923903518885763,
+                  "f1": 0.9925230972181862,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.2777777777777778,
+                  "recall": 0.5343511450381679,
+                  "f1": 0.36553524804177545,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2736,
+                  165,
+                  5,
+                  0,
+                  161
+                ],
+                [
+                  23,
+                  453697,
+                  789,
+                  0,
+                  21
+                ],
+                [
+                  2,
+                  823,
+                  107590,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  21,
+                  39,
+                  1,
+                  0,
+                  70
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          }
+        ]
+      },
+      "torch_mlp": {
+        "regime": "local_only",
+        "model": "torch_mlp",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.912594785453248,
+        "std_accuracy": 0.008238141006604995,
+        "mean_f1_macro": 0.4087968470253719,
+        "std_f1_macro": 0.0064516833796072716,
+        "mean_f1_weighted": 0.9267046499617846,
+        "std_f1_weighted": 0.006304822869016297,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 30004,
+            "local_classes_seen": 5,
+            "train_seconds": 0.6930776999797672,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9178693872792755,
+              "precision_macro": 0.3907015490161252,
+              "recall_macro": 0.5673718604230874,
+              "f1_macro": 0.412175278444904,
+              "precision_weighted": 0.9514703263121348,
+              "recall_weighted": 0.9178693872792755,
+              "f1_weighted": 0.9313750433106929,
+              "roc_auc_macro": 0.9790034931947418,
+              "pr_auc_macro": 0.5312132371892208,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.12929895589175366,
+                  "recall": 0.9892402999673948,
+                  "f1": 0.22870496004824364,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9837883797379615,
+                  "recall": 0.913873671704838,
+                  "f1": 0.9475431076762345,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8404204094509107,
+                  "recall": 0.9337453304432044,
+                  "f1": 0.8846283245000415,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  3034,
+                  21,
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  19941,
+                  415383,
+                  19206,
+                  0,
+                  0
+                ],
+                [
+                  366,
+                  6817,
+                  101232,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  124,
+                  4,
+                  3,
+                  0,
+                  0
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 0.7146131000481546,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9149796784227417,
+              "precision_macro": 0.38619137477582005,
+              "recall_macro": 0.545630544492414,
+              "f1_macro": 0.40856647844627536,
+              "precision_weighted": 0.9468771611071733,
+              "recall_weighted": 0.9149796784227417,
+              "f1_weighted": 0.927565850490693,
+              "roc_auc_macro": 0.9758975856166406,
+              "pr_auc_macro": 0.4474048661170865,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.12788993428206705,
+                  "recall": 0.8819693511574829,
+                  "f1": 0.22338756296969198,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.982910083193411,
+                  "recall": 0.9105471586033925,
+                  "f1": 0.9453458611667239,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8201568564036222,
+                  "recall": 0.9356362127011945,
+                  "f1": 0.8740989680949611,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  2705,
+                  346,
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  18189,
+                  413871,
+                  22221,
+                  0,
+                  249
+                ],
+                [
+                  253,
+                  6725,
+                  101437,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  3,
+                  123,
+                  5,
+                  0,
+                  0
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 30003,
+            "local_classes_seen": 5,
+            "train_seconds": 0.5495867999270558,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.8990120940321153,
+              "precision_macro": 0.378553090332994,
+              "recall_macro": 0.5634328626584979,
+              "f1_macro": 0.3976387784120353,
+              "precision_weighted": 0.9460173301813803,
+              "recall_weighted": 0.8990120940321153,
+              "f1_weighted": 0.9174960996900046,
+              "roc_auc_macro": 0.9478539576522049,
+              "pr_auc_macro": 0.45782542444265395,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.10241738894907909,
+                  "recall": 0.9863058363221389,
+                  "f1": 0.18556574548354446,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9857133440589044,
+                  "recall": 0.8883044023496799,
+                  "f1": 0.9344772798020698,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8046347186569868,
+                  "recall": 0.9425540746206705,
+                  "f1": 0.8681508667745621,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  3025,
+                  31,
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  25973,
+                  403761,
+                  24796,
+                  0,
+                  0
+                ],
+                [
+                  413,
+                  5815,
+                  102187,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  124,
+                  3,
+                  4,
+                  0,
+                  0
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 30002,
+            "local_classes_seen": 5,
+            "train_seconds": 0.6014281999086961,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.9227603431617584,
+              "precision_macro": 0.3945738202328407,
+              "recall_macro": 0.5683191833587293,
+              "f1_macro": 0.4172779884370418,
+              "precision_weighted": 0.9533634243104823,
+              "recall_weighted": 0.9227603431617584,
+              "f1_weighted": 0.9350485994865942,
+              "roc_auc_macro": 0.9785848643092615,
+              "pr_auc_macro": 0.4712034065513513,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.14034517954903963,
+                  "recall": 0.9863058363221389,
+                  "f1": 0.2457251939401324,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9841824912399684,
+                  "recall": 0.9194970629001386,
+                  "f1": 0.9507407988753233,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.8483414303751955,
+                  "recall": 0.9357930175713692,
+                  "f1": 0.8899239493697534,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  3025,
+                  31,
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  18123,
+                  417939,
+                  18122,
+                  0,
+                  346
+                ],
+                [
+                  281,
+                  6680,
+                  101454,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  124,
+                  3,
+                  4,
+                  0,
+                  0
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 30001,
+            "local_classes_seen": 5,
+            "train_seconds": 0.7797113000415266,
+            "test_metrics": {
+              "num_samples": 566147,
+              "accuracy": 0.908352424370349,
+              "precision_macro": 0.3818453685042801,
+              "recall_macro": 0.5691816284287602,
+              "f1_macro": 0.40832571138660284,
+              "precision_weighted": 0.9468495541156824,
+              "recall_weighted": 0.908352424370349,
+              "f1_weighted": 0.9220376568309385,
+              "roc_auc_macro": 0.9732798060880115,
+              "pr_auc_macro": 0.5494809636537035,
+              "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+              "per_class": {
+                "Brute Force": {
+                  "precision": 0.1341820440028389,
+                  "recall": 0.9863058363221389,
+                  "f1": 0.23622662137362851,
+                  "support": 3067
+                },
+                "Normal": {
+                  "precision": 0.9915866586353804,
+                  "recall": 0.8945790156865333,
+                  "f1": 0.9405882305315911,
+                  "support": 454530
+                },
+                "Other/Anomaly": {
+                  "precision": 0.783458139883181,
+                  "recall": 0.9650232901351289,
+                  "f1": 0.8648137050277944,
+                  "support": 108415
+                },
+                "SQL Injection": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 4
+                },
+                "XSS": {
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "f1": 0.0,
+                  "support": 131
+                }
+              },
+              "confusion_matrix": [
+                [
+                  3025,
+                  29,
+                  13,
+                  0,
+                  0
+                ],
+                [
+                  19019,
+                  406613,
+                  28898,
+                  0,
+                  0
+                ],
+                [
+                  374,
+                  3418,
+                  104623,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  125,
+                  1,
+                  5,
+                  0,
+                  0
+                ]
+              ],
+              "class_names": [
+                "Brute Force",
+                "Normal",
+                "Other/Anomaly",
+                "SQL Injection",
+                "XSS"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flower_fedavg_iid_1round": {
+    "regime": "federated_fedavg",
+    "framework": "flower==1.45.0",
+    "device": "cuda",
+    "seed": 42,
+    "partition_strategy": "iid",
+    "dirichlet_alpha": null,
+    "num_clients": 5,
+    "num_rounds": 1,
+    "local_epochs": 1,
+    "batch_size": 1024,
+    "parameter_keys": [
+      "net.0.weight",
+      "net.0.bias",
+      "net.1.weight",
+      "net.1.bias",
+      "net.4.weight",
+      "net.4.bias",
+      "net.5.weight",
+      "net.5.bias",
+      "net.8.weight",
+      "net.8.bias"
+    ],
+    "parameter_shapes": [
+      [
+        128,
+        78
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        5,
+        64
+      ],
+      [
+        5
+      ]
+    ],
+    "single_model_payload_bytes": 76308,
+    "total_training_seconds": 15.946937699918635,
+    "total_communication_payload_bytes": 763080,
+    "total_communication_serialized_wire_bytes": 775880,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 30004,
+        "class_counts": {
+          "Normal": 24093,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 30003,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 30003,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 163,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 30002,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 162,
+          "XSS": 7,
+          "SQL Injection": 3
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 30001,
+        "class_counts": {
+          "Normal": 24092,
+          "Other/Anomaly": 5738,
+          "Brute Force": 162,
+          "XSS": 6,
+          "SQL Injection": 3
+        }
+      }
+    ],
+    "federated_normalization_client_stats": [
+      {
+        "client_index": 0,
+        "inf_values_converted": 41,
+        "inf_rows_affected": 28,
+        "nan_values_initial": 15,
+        "nan_rows_initial": 15,
+        "total_nan_values_after_conversion": 56,
+        "total_rows_requiring_imputation": 28
+      },
+      {
+        "client_index": 1,
+        "inf_values_converted": 61,
+        "inf_rows_affected": 42,
+        "nan_values_initial": 23,
+        "nan_rows_initial": 23,
+        "total_nan_values_after_conversion": 84,
+        "total_rows_requiring_imputation": 42
+      },
+      {
+        "client_index": 2,
+        "inf_values_converted": 53,
+        "inf_rows_affected": 34,
+        "nan_values_initial": 15,
+        "nan_rows_initial": 15,
+        "total_nan_values_after_conversion": 68,
+        "total_rows_requiring_imputation": 34
+      },
+      {
+        "client_index": 3,
+        "inf_values_converted": 52,
+        "inf_rows_affected": 39,
+        "nan_values_initial": 26,
+        "nan_rows_initial": 26,
+        "total_nan_values_after_conversion": 78,
+        "total_rows_requiring_imputation": 39
+      },
+      {
+        "client_index": 4,
+        "inf_values_converted": 45,
+        "inf_rows_affected": 31,
+        "nan_values_initial": 17,
+        "nan_rows_initial": 17,
+        "total_nan_values_after_conversion": 62,
+        "total_rows_requiring_imputation": 31
+      }
+    ],
+    "val_sanitization_stats": {
+      "inf_values_converted": 283,
+      "inf_rows_affected": 164,
+      "nan_values_initial": 45,
+      "nan_rows_initial": 45,
+      "total_nan_values_after_conversion": 328,
+      "total_rows_requiring_imputation": 164
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 646,
+      "inf_rows_affected": 356,
+      "nan_values_initial": 66,
+      "nan_rows_initial": 66,
+      "total_nan_values_after_conversion": 712,
+      "total_rows_requiring_imputation": 356
+    },
+    "round_communication_logs": [
+      {
+        "round": 1,
+        "clients_aggregated": 5,
+        "total_examples": 150013,
+        "client_examples": {
+          "client_3": 30002,
+          "client_1": 30003,
+          "client_4": 30001,
+          "client_0": 30004,
+          "client_2": 30003
+        },
+        "mean_client_train_loss": 0.9424470193585652,
+        "download_payload_bytes": 381540,
+        "upload_payload_bytes": 381540,
+        "download_serialized_wire_bytes": 387940,
+        "upload_serialized_wire_bytes": 387940,
+        "total_payload_bytes": 763080,
+        "total_serialized_wire_bytes": 775880,
+        "protocol_framing_overhead_bytes": 12800,
+        "round_seconds": 7.732518799952231
+      }
+    ],
+    "val_round_history": [
+      {
+        "round": 0,
+        "val_accuracy": 0.03582114860830952,
+        "val_f1_macro": 0.03043916753699808,
+        "val_f1_weighted": 0.06206026268056612
+      },
+      {
+        "round": 1,
+        "val_accuracy": 0.7909019934787139,
+        "val_f1_macro": 0.34290583554136994,
+        "val_f1_weighted": 0.8301767726674468
+      }
+    ],
+    "final_test_metrics": {
+      "num_samples": 566147,
+      "accuracy": 0.7901587396912816,
+      "precision_macro": 0.3331976034767893,
+      "recall_macro": 0.5399652928171653,
+      "f1_macro": 0.34232257910356245,
+      "precision_weighted": 0.9154703272277367,
+      "recall_weighted": 0.7901587396912816,
+      "f1_weighted": 0.8292546153003019,
+      "roc_auc_macro": 0.8085207663816677,
+      "pr_auc_macro": 0.41091250457580725,
+      "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+      "per_class": {
+        "Brute Force": {
+          "precision": 0.05555453459524028,
+          "recall": 0.9856537332898598,
+          "f1": 0.10518075223548241,
+          "support": 3067
+        },
+        "Normal": {
+          "precision": 0.9925176532506834,
+          "recall": 0.7468065914241084,
+          "f1": 0.8523065527566271,
+          "support": 454530
+        },
+        "Other/Anomaly": {
+          "precision": 0.6179158295380228,
+          "recall": 0.9673661393718581,
+          "f1": 0.7541255905257027,
+          "support": 108415
+        },
+        "SQL Injection": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "XSS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 131
+        }
+      },
+      "confusion_matrix": [
+        [
+          3023,
+          29,
+          15,
+          0,
+          0
+        ],
+        [
+          50255,
+          339446,
+          64829,
+          0,
+          0
+        ],
+        [
+          1011,
+          2527,
+          104877,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          125,
+          1,
+          5,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "Brute Force",
+        "Normal",
+        "Other/Anomaly",
+        "SQL Injection",
+        "XSS"
+      ]
+    },
+    "inference_latency": {
+      "single_event_trials": 200,
+      "median_ms": 0.41719997534528375,
+      "p95_ms": 0.5286499508656559,
+      "p99_ms": 0.7703780313022418,
+      "mean_ms": 0.43589649721980095,
+      "batch_size": 1024,
+      "batch_total_ms": 0.5970000056549907,
+      "batch_throughput_samples_per_sec": 1715242.8648246527
+    }
+  },
+  "flower_fedavg_dirichlet_0_5_1round": {
+    "regime": "federated_fedavg",
+    "framework": "flower==1.45.0",
+    "device": "cuda",
+    "seed": 42,
+    "partition_strategy": "dirichlet",
+    "dirichlet_alpha": 0.5,
+    "num_clients": 5,
+    "num_rounds": 1,
+    "local_epochs": 1,
+    "batch_size": 1024,
+    "parameter_keys": [
+      "net.0.weight",
+      "net.0.bias",
+      "net.1.weight",
+      "net.1.bias",
+      "net.4.weight",
+      "net.4.bias",
+      "net.5.weight",
+      "net.5.bias",
+      "net.8.weight",
+      "net.8.bias"
+    ],
+    "parameter_shapes": [
+      [
+        128,
+        78
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        5,
+        64
+      ],
+      [
+        5
+      ]
+    ],
+    "single_model_payload_bytes": 76308,
+    "total_training_seconds": 16.80154589994345,
+    "total_communication_payload_bytes": 763080,
+    "total_communication_serialized_wire_bytes": 775880,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 21979,
+        "class_counts": {
+          "Normal": 15753,
+          "Other/Anomaly": 6177,
+          "Brute Force": 37,
+          "XSS": 11,
+          "SQL Injection": 1
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 72316,
+        "class_counts": {
+          "Normal": 57276,
+          "Other/Anomaly": 14760,
+          "Brute Force": 274,
+          "XSS": 6
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 5329,
+        "class_counts": {
+          "Other/Anomaly": 4932,
+          "Brute Force": 316,
+          "Normal": 70,
+          "SQL Injection": 11
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 33466,
+        "class_counts": {
+          "Normal": 30682,
+          "Other/Anomaly": 2777,
+          "SQL Injection": 3,
+          "XSS": 2,
+          "Brute Force": 2
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 16923,
+        "class_counts": {
+          "Normal": 16680,
+          "Brute Force": 184,
+          "Other/Anomaly": 44,
+          "XSS": 15
+        }
+      }
+    ],
+    "federated_normalization_client_stats": [
+      {
+        "client_index": 0,
+        "inf_values_converted": 51,
+        "inf_rows_affected": 36,
+        "nan_values_initial": 21,
+        "nan_rows_initial": 21,
+        "total_nan_values_after_conversion": 72,
+        "total_rows_requiring_imputation": 36
+      },
+      {
+        "client_index": 1,
+        "inf_values_converted": 113,
+        "inf_rows_affected": 81,
+        "nan_values_initial": 49,
+        "nan_rows_initial": 49,
+        "total_nan_values_after_conversion": 162,
+        "total_rows_requiring_imputation": 81
+      },
+      {
+        "client_index": 2,
+        "inf_values_converted": 15,
+        "inf_rows_affected": 13,
+        "nan_values_initial": 11,
+        "nan_rows_initial": 11,
+        "total_nan_values_after_conversion": 26,
+        "total_rows_requiring_imputation": 13
+      },
+      {
+        "client_index": 3,
+        "inf_values_converted": 45,
+        "inf_rows_affected": 28,
+        "nan_values_initial": 11,
+        "nan_rows_initial": 11,
+        "total_nan_values_after_conversion": 56,
+        "total_rows_requiring_imputation": 28
+      },
+      {
+        "client_index": 4,
+        "inf_values_converted": 28,
+        "inf_rows_affected": 16,
+        "nan_values_initial": 4,
+        "nan_rows_initial": 4,
+        "total_nan_values_after_conversion": 32,
+        "total_rows_requiring_imputation": 16
+      }
+    ],
+    "val_sanitization_stats": {
+      "inf_values_converted": 283,
+      "inf_rows_affected": 164,
+      "nan_values_initial": 45,
+      "nan_rows_initial": 45,
+      "total_nan_values_after_conversion": 328,
+      "total_rows_requiring_imputation": 164
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 646,
+      "inf_rows_affected": 356,
+      "nan_values_initial": 66,
+      "nan_rows_initial": 66,
+      "total_nan_values_after_conversion": 712,
+      "total_rows_requiring_imputation": 356
+    },
+    "round_communication_logs": [
+      {
+        "round": 1,
+        "clients_aggregated": 5,
+        "total_examples": 150013,
+        "client_examples": {
+          "client_2": 5329,
+          "client_3": 33466,
+          "client_4": 16923,
+          "client_0": 21979,
+          "client_1": 72316
+        },
+        "mean_client_train_loss": 0.9091851806235752,
+        "download_payload_bytes": 381540,
+        "upload_payload_bytes": 381540,
+        "download_serialized_wire_bytes": 387940,
+        "upload_serialized_wire_bytes": 387940,
+        "total_payload_bytes": 763080,
+        "total_serialized_wire_bytes": 775880,
+        "protocol_framing_overhead_bytes": 12800,
+        "round_seconds": 7.0511673000874
+      }
+    ],
+    "val_round_history": [
+      {
+        "round": 0,
+        "val_accuracy": 0.03582114860830952,
+        "val_f1_macro": 0.03043916753699808,
+        "val_f1_weighted": 0.06206026268056612
+      },
+      {
+        "round": 1,
+        "val_accuracy": 0.9356667714688437,
+        "val_f1_macro": 0.4175126182052362,
+        "val_f1_weighted": 0.9392633027427856
+      }
+    ],
+    "final_test_metrics": {
+      "num_samples": 566147,
+      "accuracy": 0.9346282855866056,
+      "precision_macro": 0.3979114726568624,
+      "recall_macro": 0.4613794861785433,
+      "f1_macro": 0.41658969392296674,
+      "precision_weighted": 0.9432259658267943,
+      "recall_weighted": 0.9346282855866056,
+      "f1_weighted": 0.938236522878859,
+      "roc_auc_macro": 0.8822795998749692,
+      "pr_auc_macro": 0.4330182553116403,
+      "auc_note": "Multi-class macro OvR ROC-AUC and PR-AUC computed across all classes",
+      "per_class": {
+        "Brute Force": {
+          "precision": 0.17398293557561517,
+          "recall": 0.45875448320834694,
+          "f1": 0.25228617536309844,
+          "support": 3067
+        },
+        "Normal": {
+          "precision": 0.9726115413417313,
+          "recall": 0.9458231579873716,
+          "f1": 0.9590303176318763,
+          "support": 454530
+        },
+        "Other/Anomaly": {
+          "precision": 0.8429628863669657,
+          "recall": 0.9023197896969977,
+          "f1": 0.8716319766198589,
+          "support": 108415
+        },
+        "SQL Injection": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "XSS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 131
+        }
+      },
+      "confusion_matrix": [
+        [
+          1407,
+          1419,
+          241,
+          0,
+          0
+        ],
+        [
+          6642,
+          429905,
+          17983,
+          0,
+          0
+        ],
+        [
+          38,
+          10552,
+          97825,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          131,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_names": [
+        "Brute Force",
+        "Normal",
+        "Other/Anomaly",
+        "SQL Injection",
+        "XSS"
+      ]
+    },
+    "inference_latency": {
+      "single_event_trials": 200,
+      "median_ms": 0.46384992310777307,
+      "p95_ms": 0.8199799573048948,
+      "p99_ms": 1.0099420056212691,
+      "mean_ms": 0.5268810014240444,
+      "batch_size": 1024,
+      "batch_total_ms": 0.6307000294327736,
+      "batch_throughput_samples_per_sec": 1623592.7575918217
+    }
+  }
+}

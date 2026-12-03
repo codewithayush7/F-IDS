@@ -1,0 +1,1753 @@
+{
+  "is_smoke_test": true,
+  "note": "One-seed, one-round verification smoke test only; NOT final research results.",
+  "track_name": "csic2010_binary",
+  "seed": 42,
+  "subsample_cap_applied": null,
+  "class_names": [
+    "Normal",
+    "Other/Anomaly"
+  ],
+  "feature_count": 10,
+  "generated_at_utc": "2026-12-03T14:35:54.144022+00:00",
+  "centralized": {
+    "train_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "val_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "models": {
+      "majority": {
+        "regime": "centralized",
+        "model": "majority",
+        "train_seconds": 0.002267500036396086,
+        "val_metrics": {
+          "num_samples": 9507,
+          "accuracy": 0.7362995687388241,
+          "precision_macro": 0.36814978436941204,
+          "recall_macro": 0.5,
+          "f1_macro": 0.42406251893136243,
+          "precision_weighted": 0.5421370549249783,
+          "recall_weighted": 0.7362995687388241,
+          "f1_weighted": 0.6244740996149232,
+          "roc_auc_macro": 0.5,
+          "pr_auc_macro": 0.263700431261176,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.7362995687388241,
+              "recall": 1.0,
+              "f1": 0.8481250378627249,
+              "support": 7000
+            },
+            "Other/Anomaly": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2507
+            }
+          },
+          "confusion_matrix": [
+            [
+              7000,
+              0
+            ],
+            [
+              2507,
+              0
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 19212,
+          "accuracy": 0.73912138246929,
+          "precision_macro": 0.369560691234645,
+          "recall_macro": 0.5,
+          "f1_macro": 0.42499700706333055,
+          "precision_weighted": 0.5463004180233145,
+          "recall_weighted": 0.73912138246929,
+          "f1_weighted": 0.6282487508119189,
+          "roc_auc_macro": 0.5,
+          "pr_auc_macro": 0.26087861753070996,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.73912138246929,
+              "recall": 1.0,
+              "f1": 0.8499940141266611,
+              "support": 14200
+            },
+            "Other/Anomaly": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5012
+            }
+          },
+          "confusion_matrix": [
+            [
+              14200,
+              0
+            ],
+            [
+              5012,
+              0
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.009600073099136353,
+          "p95_ms": 0.010099966311827302,
+          "p99_ms": 0.014611994847655286,
+          "mean_ms": 0.009748002630658448,
+          "batch_size": 1024,
+          "batch_total_ms": 0.028999987989664078,
+          "batch_throughput_samples_per_sec": 35310359.45135443
+        }
+      },
+      "logistic_regression": {
+        "regime": "centralized",
+        "model": "logistic_regression",
+        "train_seconds": 0.09039739996660501,
+        "val_metrics": {
+          "num_samples": 9507,
+          "accuracy": 0.3694120122015357,
+          "precision_macro": 0.5207867242028732,
+          "recall_macro": 0.516868140634794,
+          "f1_macro": 0.3665051271996175,
+          "precision_weighted": 0.6384353284274036,
+          "recall_weighted": 0.3694120122015357,
+          "f1_weighted": 0.3462246391349924,
+          "roc_auc_macro": 0.5980383782551713,
+          "pr_auc_macro": 0.4999473251219132,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.7697262479871175,
+              "recall": 0.20485714285714285,
+              "f1": 0.32359246304862915,
+              "support": 7000
+            },
+            "Other/Anomaly": {
+              "precision": 0.271847200418629,
+              "recall": 0.8288791384124452,
+              "f1": 0.40941779135060585,
+              "support": 2507
+            }
+          },
+          "confusion_matrix": [
+            [
+              1434,
+              5566
+            ],
+            [
+              429,
+              2078
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 19212,
+          "accuracy": 0.6883198001249219,
+          "precision_macro": 0.6743814982926482,
+          "recall_macro": 0.7252511156323416,
+          "f1_macro": 0.6638853963746081,
+          "precision_weighted": 0.783652076138153,
+          "recall_weighted": 0.6883198001249219,
+          "f1_weighted": 0.7072258021000682,
+          "roc_auc_macro": 0.7951822597596755,
+          "pr_auc_macro": 0.6306069132108126,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.9028649921507065,
+              "recall": 0.6480281690140846,
+              "f1": 0.7545096753033782,
+              "support": 14200
+            },
+            "Other/Anomaly": {
+              "precision": 0.4458980044345898,
+              "recall": 0.8024740622505986,
+              "f1": 0.5732611174458381,
+              "support": 5012
+            }
+          },
+          "confusion_matrix": [
+            [
+              9202,
+              4998
+            ],
+            [
+              990,
+              4022
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.09049999061971903,
+          "p95_ms": 0.15765991993248452,
+          "p99_ms": 0.1980939926579591,
+          "mean_ms": 0.09938100061845034,
+          "batch_size": 1024,
+          "batch_total_ms": 0.12779992539435625,
+          "batch_throughput_samples_per_sec": 8012524.239276439
+        }
+      },
+      "random_forest": {
+        "regime": "centralized",
+        "model": "random_forest",
+        "train_seconds": 0.4023470999673009,
+        "val_metrics": {
+          "num_samples": 9507,
+          "accuracy": 0.5746292205743136,
+          "precision_macro": 0.6708335173584937,
+          "recall_macro": 0.6961653370562425,
+          "f1_macro": 0.5724223880450943,
+          "precision_weighted": 0.8090637397605792,
+          "recall_weighted": 0.5746292205743136,
+          "f1_weighted": 0.5869396626479974,
+          "roc_auc_macro": 0.8897127186734287,
+          "pr_auc_macro": 0.8305888426146628,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.9633228840125392,
+              "recall": 0.439,
+              "f1": 0.6031403336604514,
+              "support": 7000
+            },
+            "Other/Anomaly": {
+              "precision": 0.3783441507044483,
+              "recall": 0.9533306741124851,
+              "f1": 0.541704442429737,
+              "support": 2507
+            }
+          },
+          "confusion_matrix": [
+            [
+              3073,
+              3927
+            ],
+            [
+              117,
+              2390
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 19212,
+          "accuracy": 0.49901103476993547,
+          "precision_macro": 0.6488957747930494,
+          "recall_macro": 0.6481816878927195,
+          "f1_macro": 0.49900917658872945,
+          "precision_weighted": 0.7975829904411135,
+          "recall_weighted": 0.49901103476993547,
+          "f1_weighted": 0.4985477449962825,
+          "roc_auc_macro": 0.7013808057844273,
+          "pr_auc_macro": 0.41273681191623013,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.9597989949748744,
+              "recall": 0.3362676056338028,
+              "f1": 0.4980443285528031,
+              "support": 14200
+            },
+            "Other/Anomaly": {
+              "precision": 0.3379925546112243,
+              "recall": 0.960095770151636,
+              "f1": 0.49997402462465584,
+              "support": 5012
+            }
+          },
+          "confusion_matrix": [
+            [
+              4775,
+              9425
+            ],
+            [
+              200,
+              4812
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 16.875750035978854,
+          "p95_ms": 19.616339961066835,
+          "p99_ms": 22.186104977736246,
+          "mean_ms": 17.58825100318063,
+          "batch_size": 1024,
+          "batch_total_ms": 17.39560009445995,
+          "batch_throughput_samples_per_sec": 58865.45991167718
+        }
+      },
+      "torch_mlp": {
+        "regime": "centralized",
+        "model": "torch_mlp",
+        "device": "cuda",
+        "epochs": 2,
+        "model_payload_bytes": 40712,
+        "train_seconds": 5.357504199957475,
+        "epoch_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.5553043597651104,
+            "val_accuracy": 0.2736930682654886,
+            "val_f1_macro": 0.23267774061447768
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.4771461250625174,
+            "val_accuracy": 0.284632376143894,
+            "val_f1_macro": 0.24903023176491285
+          }
+        ],
+        "val_metrics": {
+          "num_samples": 9507,
+          "accuracy": 0.284632376143894,
+          "precision_macro": 0.495487171982975,
+          "recall_macro": 0.4989807396432845,
+          "f1_macro": 0.24903023176491285,
+          "precision_weighted": 0.6052254550485363,
+          "recall_weighted": 0.284632376143894,
+          "f1_weighted": 0.17175465944860263,
+          "roc_auc_macro": 0.7217939198814748,
+          "pr_auc_macro": 0.6077112922618824,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.7276887871853547,
+              "recall": 0.04542857142857143,
+              "f1": 0.08551835417507059,
+              "support": 7000
+            },
+            "Other/Anomaly": {
+              "precision": 0.26328555678059534,
+              "recall": 0.9525329078579976,
+              "f1": 0.4125421093547551,
+              "support": 2507
+            }
+          },
+          "confusion_matrix": [
+            [
+              318,
+              6682
+            ],
+            [
+              119,
+              2388
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "test_metrics": {
+          "num_samples": 19212,
+          "accuracy": 0.6728607120549657,
+          "precision_macro": 0.7028734640434311,
+          "recall_macro": 0.7595905882220699,
+          "f1_macro": 0.6616638158817356,
+          "precision_weighted": 0.8283316830015843,
+          "recall_weighted": 0.6728607120549657,
+          "f1_weighted": 0.6910993186112457,
+          "roc_auc_macro": 0.8676386601733306,
+          "pr_auc_macro": 0.7369098793738283,
+          "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+          "per_class": {
+            "Normal": {
+              "precision": 0.9652051251910192,
+              "recall": 0.5782394366197183,
+              "f1": 0.7232131060906328,
+              "support": 14200
+            },
+            "Other/Anomaly": {
+              "precision": 0.44054180289584305,
+              "recall": 0.9409417398244214,
+              "f1": 0.6001145256728383,
+              "support": 5012
+            }
+          },
+          "confusion_matrix": [
+            [
+              8211,
+              5989
+            ],
+            [
+              296,
+              4716
+            ]
+          ],
+          "class_names": [
+            "Normal",
+            "Other/Anomaly"
+          ]
+        },
+        "inference_latency": {
+          "single_event_trials": 200,
+          "median_ms": 0.8242499898187816,
+          "p95_ms": 1.3914099952671672,
+          "p99_ms": 1.9263099762611064,
+          "mean_ms": 0.911036001634784,
+          "batch_size": 1024,
+          "batch_total_ms": 0.9329000022262335,
+          "batch_throughput_samples_per_sec": 1097652.4788898802
+        }
+      }
+    }
+  },
+  "local_only_iid": {
+    "partition_strategy": "iid",
+    "dirichlet_alpha": null,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 13670,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3510
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      }
+    ],
+    "models": {
+      "logistic_regression": {
+        "regime": "local_only",
+        "model": "logistic_regression",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.6898084530501769,
+        "std_accuracy": 0.0049766228420881605,
+        "mean_f1_macro": 0.6652480760887478,
+        "std_f1_macro": 0.003449171431961962,
+        "mean_f1_weighted": 0.7085676565914625,
+        "std_f1_weighted": 0.004544830998094042,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 13670,
+            "local_classes_seen": 2,
+            "train_seconds": 0.03014210006222129,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6973245887986675,
+              "precision_macro": 0.6754132314728262,
+              "recall_macro": 0.7252104807616649,
+              "f1_macro": 0.6698413934944193,
+              "precision_weighted": 0.781483595598132,
+              "recall_weighted": 0.6973245887986675,
+              "f1_weighted": 0.7153971572424678,
+              "roc_auc_macro": 0.7979549433472342,
+              "pr_auc_macro": 0.6341240676657707,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.89720511605874,
+                  "recall": 0.6669014084507042,
+                  "f1": 0.7650979600080792,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.4536213468869123,
+                  "recall": 0.7835195530726257,
+                  "f1": 0.5745848269807594,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  9470,
+                  4730
+                ],
+                [
+                  1085,
+                  3927
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.04085260001011193,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6867582760774515,
+              "precision_macro": 0.6742328370252996,
+              "recall_macro": 0.725227566516417,
+              "f1_macro": 0.6628304197446877,
+              "precision_weighted": 0.7840455603184031,
+              "recall_weighted": 0.6867582760774515,
+              "f1_weighted": 0.7057864853924867,
+              "roc_auc_macro": 0.7953618147432078,
+              "pr_auc_macro": 0.6309180253123914,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9038499506416584,
+                  "recall": 0.6447887323943662,
+                  "f1": 0.7526510480887793,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.4446157234089408,
+                  "recall": 0.8056664006384677,
+                  "f1": 0.573009791400596,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  9156,
+                  5044
+                ],
+                [
+                  974,
+                  4038
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.04833270004019141,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6931084738704976,
+              "precision_macro": 0.674139722396634,
+              "recall_macro": 0.7241657486820363,
+              "f1_macro": 0.6667198742901929,
+              "precision_weighted": 0.7814580035184684,
+              "recall_weighted": 0.6931084738704976,
+              "f1_weighted": 0.7115697545979695,
+              "roc_auc_macro": 0.7950448220046535,
+              "pr_auc_macro": 0.6288948763881856,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.8985409867536955,
+                  "recall": 0.6592253521126761,
+                  "f1": 0.7605004468275246,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.4497384580395724,
+                  "recall": 0.7891061452513967,
+                  "f1": 0.5729393017528611,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  9361,
+                  4839
+                ],
+                [
+                  1057,
+                  3955
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.04969630006235093,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6830106183635228,
+              "precision_macro": 0.6732135133491983,
+              "recall_macro": 0.7241769893101626,
+              "f1_macro": 0.6599803573918704,
+              "precision_weighted": 0.7840704109743375,
+              "recall_weighted": 0.6830106183635228,
+              "f1_weighted": 0.7023007649533789,
+              "roc_auc_macro": 0.7924670860357678,
+              "pr_auc_macro": 0.624439435155152,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9050139832201358,
+                  "recall": 0.6380985915492958,
+                  "f1": 0.7484718321493474,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.4414130434782609,
+                  "recall": 0.8102553870710295,
+                  "f1": 0.5714888826343935,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  9061,
+                  5139
+                ],
+                [
+                  951,
+                  4061
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.07005640002898872,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6888403081407454,
+              "precision_macro": 0.6806029702634676,
+              "recall_macro": 0.7338655396063531,
+              "f1_macro": 0.6668683355225687,
+              "precision_weighted": 0.7919039414640969,
+              "recall_weighted": 0.6888403081407454,
+              "f1_weighted": 0.7077841207710094,
+              "roc_auc_macro": 0.7951244478041432,
+              "pr_auc_macro": 0.6294938401661042,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9133319927609089,
+                  "recall": 0.6397183098591549,
+                  "f1": 0.7524227615340014,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.44787394776602635,
+                  "recall": 0.8280127693535515,
+                  "f1": 0.581313909511136,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  9084,
+                  5116
+                ],
+                [
+                  862,
+                  4150
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          }
+        ]
+      },
+      "random_forest": {
+        "regime": "local_only",
+        "model": "random_forest",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.5116697897147617,
+        "std_accuracy": 0.006645352562567005,
+        "mean_f1_macro": 0.5111816183816245,
+        "std_f1_macro": 0.006421853508976126,
+        "mean_f1_weighted": 0.5181220858146409,
+        "std_f1_weighted": 0.008824223227572968,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 13670,
+            "local_classes_seen": 2,
+            "train_seconds": 0.3280689000384882,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.5161877992921091,
+              "precision_macro": 0.6332499243043188,
+              "recall_macro": 0.6450841642030957,
+              "f1_macro": 0.5154513278903936,
+              "precision_weighted": 0.7731155685971907,
+              "recall_weighted": 0.5161877992921091,
+              "f1_weighted": 0.5244856392908759,
+              "roc_auc_macro": 0.623262234018637,
+              "pr_auc_macro": 0.3105062789914104,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9257073424752648,
+                  "recall": 0.3755633802816901,
+                  "f1": 0.5343419668353289,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.340792506133373,
+                  "recall": 0.9146049481245012,
+                  "f1": 0.49656068894545846,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  5333,
+                  8867
+                ],
+                [
+                  428,
+                  4584
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.23095390002708882,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.512544243181345,
+              "precision_macro": 0.633127355472,
+              "recall_macro": 0.6435230657689152,
+              "f1_macro": 0.5119839040306331,
+              "precision_weighted": 0.7736190668245918,
+              "recall_weighted": 0.512544243181345,
+              "f1_weighted": 0.5198923466062717,
+              "roc_auc_macro": 0.6851152164382945,
+              "pr_auc_macro": 0.39857392743852965,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.926893872505739,
+                  "recall": 0.36964788732394366,
+                  "f1": 0.5285203644968031,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.33936083843826115,
+                  "recall": 0.9173982442138867,
+                  "f1": 0.49544744356446313,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  5249,
+                  8951
+                ],
+                [
+                  414,
+                  4598
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.28727069997694343,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.5139496148240683,
+              "precision_macro": 0.6345986848165951,
+              "recall_macro": 0.6451838123714353,
+              "f1_macro": 0.5133822656131025,
+              "precision_weighted": 0.7753457207601369,
+              "recall_weighted": 0.5139496148240683,
+              "f1_weighted": 0.5213286140130315,
+              "roc_auc_macro": 0.6731149958409676,
+              "pr_auc_macro": 0.3893757567571946,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9288990825688074,
+                  "recall": 0.37077464788732395,
+                  "f1": 0.5299979867123011,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.34029828706438275,
+                  "recall": 0.9195929768555466,
+                  "f1": 0.49676654451390384,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  5265,
+                  8935
+                ],
+                [
+                  403,
+                  4609
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.22985180001705885,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.4987507807620237,
+              "precision_macro": 0.6382836197901762,
+              "recall_macro": 0.6412279543180873,
+              "f1_macro": 0.4987124488637361,
+              "precision_weighted": 0.7831127798659405,
+              "recall_weighted": 0.4987507807620237,
+              "f1_weighted": 0.5008088386343705,
+              "roc_auc_macro": 0.7533948804559198,
+              "pr_auc_macro": 0.6576408126253412,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9411196911196911,
+                  "recall": 0.34330985915492956,
+                  "f1": 0.5030959752321982,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.3354475484606613,
+                  "recall": 0.939146049481245,
+                  "f1": 0.4943289224952741,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  4875,
+                  9325
+                ],
+                [
+                  305,
+                  4707
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.24008689995389432,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.5169165105142619,
+              "precision_macro": 0.6388278027325774,
+              "recall_macro": 0.6495146296775064,
+              "f1_macro": 0.5163781455102574,
+              "precision_weighted": 0.7805076601702048,
+              "recall_weighted": 0.5169165105142619,
+              "f1_weighted": 0.5240949905286548,
+              "roc_auc_macro": 0.6452481860436361,
+              "pr_auc_macro": 0.32722903824689703,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9350787192641076,
+                  "recall": 0.3722535211267606,
+                  "f1": 0.5325139777363622,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.34257688620104726,
+                  "recall": 0.9267757382282522,
+                  "f1": 0.5002423132841527,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  5286,
+                  8914
+                ],
+                [
+                  367,
+                  4645
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          }
+        ]
+      },
+      "torch_mlp": {
+        "regime": "local_only",
+        "model": "torch_mlp",
+        "partition_strategy": "iid",
+        "dirichlet_alpha": null,
+        "mean_accuracy": 0.6538413491567769,
+        "std_accuracy": 0.0020578440912864832,
+        "mean_f1_macro": 0.6423833285226012,
+        "std_f1_macro": 0.0023969045551330372,
+        "mean_f1_weighted": 0.6729947469193325,
+        "std_f1_weighted": 0.001840626329287443,
+        "per_client": [
+          {
+            "client_id": "client_0",
+            "num_examples": 13670,
+            "local_classes_seen": 2,
+            "train_seconds": 0.5728875000495464,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6517280866125338,
+              "precision_macro": 0.681934901998375,
+              "recall_macro": 0.7327076987062038,
+              "f1_macro": 0.6399204730572023,
+              "precision_weighted": 0.8063923996508904,
+              "recall_weighted": 0.6517280866125338,
+              "f1_weighted": 0.6711042480920935,
+              "roc_auc_macro": 0.8118052519024763,
+              "pr_auc_macro": 0.6224788654444009,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9421740666588152,
+                  "recall": 0.5633802816901409,
+                  "f1": 0.7051253801066503,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.4216957373379349,
+                  "recall": 0.9020351157222666,
+                  "f1": 0.5747155660077544,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  8000,
+                  6200
+                ],
+                [
+                  491,
+                  4521
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_1",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.3200435000471771,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6549552363106392,
+              "precision_macro": 0.6870625745056599,
+              "recall_macro": 0.7388928543327001,
+              "f1_macro": 0.6436837702941669,
+              "precision_weighted": 0.8123821256253925,
+              "recall_weighted": 0.6549552363106392,
+              "f1_weighted": 0.6739917099369374,
+              "roc_auc_macro": 0.838321479154255,
+              "pr_auc_macro": 0.6634787665621698,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9491042828330762,
+                  "recall": 0.5633802816901409,
+                  "f1": 0.7070573158336647,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.42502086617824353,
+                  "recall": 0.9144054269752594,
+                  "f1": 0.5803102247546692,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  8000,
+                  6200
+                ],
+                [
+                  429,
+                  4583
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_2",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.27595919999293983,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6516239850093691,
+              "precision_macro": 0.6817700153060641,
+              "recall_macro": 0.732508177556962,
+              "f1_macro": 0.6397987971340408,
+              "precision_weighted": 0.8062002607535185,
+              "recall_weighted": 0.6516239850093691,
+              "f1_weighted": 0.6710110425228707,
+              "roc_auc_macro": 0.8124355771500512,
+              "pr_auc_macro": 0.6089519325456871,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9419521959260567,
+                  "recall": 0.5633802816901409,
+                  "f1": 0.7050632353589212,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.42158783468607147,
+                  "recall": 0.9016360734237829,
+                  "f1": 0.5745343589091603,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  8000,
+                  6200
+                ],
+                [
+                  493,
+                  4519
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_3",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.28566220006905496,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6570893191755153,
+              "precision_macro": 0.6904711302282746,
+              "recall_macro": 0.7429830378921574,
+              "f1_macro": 0.6461632834481539,
+              "precision_weighted": 0.816379209026613,
+              "recall_weighted": 0.6570893191755153,
+              "f1_weighted": 0.6758991887393259,
+              "roc_auc_macro": 0.8276413649494733,
+              "pr_auc_macro": 0.6323906879634568,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9537434430138293,
+                  "recall": 0.5633802816901409,
+                  "f1": 0.7083407118824154,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.42719881744271987,
+                  "recall": 0.922585794094174,
+                  "f1": 0.5839858550138924,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  8000,
+                  6200
+                ],
+                [
+                  388,
+                  4624
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          },
+          {
+            "client_id": "client_4",
+            "num_examples": 13669,
+            "local_classes_seen": 2,
+            "train_seconds": 0.40685869997832924,
+            "test_metrics": {
+              "num_samples": 19212,
+              "accuracy": 0.6538101186758276,
+              "precision_macro": 0.6852394510119291,
+              "recall_macro": 0.7366981216910401,
+              "f1_macro": 0.6423503186794419,
+              "precision_weighted": 0.810249280234483,
+              "recall_weighted": 0.6538101186758276,
+              "f1_weighted": 0.6729675453054355,
+              "roc_auc_macro": 0.7987258888526692,
+              "pr_auc_macro": 0.5808146996334629,
+              "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+              "per_class": {
+                "Normal": {
+                  "precision": 0.9466335344929594,
+                  "recall": 0.5633802816901409,
+                  "f1": 0.706370579665357,
+                  "support": 14200
+                },
+                "Other/Anomaly": {
+                  "precision": 0.42384536753089863,
+                  "recall": 0.9100159616919393,
+                  "f1": 0.578330057693527,
+                  "support": 5012
+                }
+              },
+              "confusion_matrix": [
+                [
+                  8000,
+                  6200
+                ],
+                [
+                  451,
+                  4561
+                ]
+              ],
+              "class_names": [
+                "Normal",
+                "Other/Anomaly"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flower_fedavg_iid_1round": {
+    "regime": "federated_fedavg",
+    "framework": "flower==1.45.0",
+    "device": "cuda",
+    "seed": 42,
+    "partition_strategy": "iid",
+    "dirichlet_alpha": null,
+    "num_clients": 5,
+    "num_rounds": 1,
+    "local_epochs": 1,
+    "batch_size": 1024,
+    "parameter_keys": [
+      "net.0.weight",
+      "net.0.bias",
+      "net.1.weight",
+      "net.1.bias",
+      "net.4.weight",
+      "net.4.bias",
+      "net.5.weight",
+      "net.5.bias",
+      "net.8.weight",
+      "net.8.bias"
+    ],
+    "parameter_shapes": [
+      [
+        128,
+        10
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        2,
+        64
+      ],
+      [
+        2
+      ]
+    ],
+    "single_model_payload_bytes": 40712,
+    "total_training_seconds": 17.009810699964873,
+    "total_communication_payload_bytes": 407120,
+    "total_communication_serialized_wire_bytes": 419920,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 13670,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3510
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 13669,
+        "class_counts": {
+          "Normal": 10160,
+          "Other/Anomaly": 3509
+        }
+      }
+    ],
+    "federated_normalization_client_stats": [
+      {
+        "client_index": 0,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 1,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 2,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 3,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 4,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      }
+    ],
+    "val_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "round_communication_logs": [
+      {
+        "round": 1,
+        "clients_aggregated": 5,
+        "total_examples": 68346,
+        "client_examples": {
+          "client_0": 13670,
+          "client_3": 13669,
+          "client_4": 13669,
+          "client_1": 13669,
+          "client_2": 13669
+        },
+        "mean_client_train_loss": 0.6302858654752455,
+        "download_payload_bytes": 203560,
+        "upload_payload_bytes": 203560,
+        "download_serialized_wire_bytes": 209960,
+        "upload_serialized_wire_bytes": 209960,
+        "total_payload_bytes": 407120,
+        "total_serialized_wire_bytes": 419920,
+        "protocol_framing_overhead_bytes": 12800,
+        "round_seconds": 9.150452400092036
+      }
+    ],
+    "val_round_history": [
+      {
+        "round": 0,
+        "val_accuracy": 0.7285158304407279,
+        "val_f1_macro": 0.5060741889337611,
+        "val_f1_weighted": 0.6627247054370216
+      },
+      {
+        "round": 1,
+        "val_accuracy": 0.24087514463027243,
+        "val_f1_macro": 0.19411714842756633,
+        "val_f1_weighted": 0.1023775515110779
+      }
+    ],
+    "final_test_metrics": {
+      "num_samples": 19212,
+      "accuracy": 0.6475119716843639,
+      "precision_macro": 0.6752821741708448,
+      "recall_macro": 0.72462709216191,
+      "f1_macro": 0.6349784431802741,
+      "precision_weighted": 0.7986635186804123,
+      "recall_weighted": 0.6475119716843639,
+      "f1_weighted": 0.6673262128138633,
+      "roc_auc_macro": 0.7724049534637996,
+      "pr_auc_macro": 0.537771014157731,
+      "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+      "per_class": {
+        "Normal": {
+          "precision": 0.9332711152589828,
+          "recall": 0.5633802816901409,
+          "f1": 0.7026172492534691,
+          "support": 14200
+        },
+        "Other/Anomaly": {
+          "precision": 0.41729323308270677,
+          "recall": 0.8858739026336792,
+          "f1": 0.567339637107079,
+          "support": 5012
+        }
+      },
+      "confusion_matrix": [
+        [
+          8000,
+          6200
+        ],
+        [
+          572,
+          4440
+        ]
+      ],
+      "class_names": [
+        "Normal",
+        "Other/Anomaly"
+      ]
+    },
+    "inference_latency": {
+      "single_event_trials": 200,
+      "median_ms": 0.970149994827807,
+      "p95_ms": 2.9211799788754313,
+      "p99_ms": 7.068655919283628,
+      "mean_ms": 1.300014997832477,
+      "batch_size": 1024,
+      "batch_total_ms": 1.1474000057205558,
+      "batch_throughput_samples_per_sec": 892452.4968578314
+    }
+  },
+  "flower_fedavg_dirichlet_0_5_1round": {
+    "regime": "federated_fedavg",
+    "framework": "flower==1.45.0",
+    "device": "cuda",
+    "seed": 42,
+    "partition_strategy": "dirichlet",
+    "dirichlet_alpha": 0.5,
+    "num_clients": 5,
+    "num_rounds": 1,
+    "local_epochs": 1,
+    "batch_size": 1024,
+    "parameter_keys": [
+      "net.0.weight",
+      "net.0.bias",
+      "net.1.weight",
+      "net.1.bias",
+      "net.4.weight",
+      "net.4.bias",
+      "net.5.weight",
+      "net.5.bias",
+      "net.8.weight",
+      "net.8.bias"
+    ],
+    "parameter_shapes": [
+      [
+        128,
+        10
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        2,
+        64
+      ],
+      [
+        2
+      ]
+    ],
+    "single_model_payload_bytes": 40712,
+    "total_training_seconds": 14.545919499942102,
+    "total_communication_payload_bytes": 407120,
+    "total_communication_serialized_wire_bytes": 419920,
+    "client_distributions": [
+      {
+        "client_id": "client_0",
+        "num_examples": 25526,
+        "class_counts": {
+          "Normal": 24064,
+          "Other/Anomaly": 1462
+        }
+      },
+      {
+        "client_id": "client_1",
+        "num_examples": 1701,
+        "class_counts": {
+          "Other/Anomaly": 1071,
+          "Normal": 630
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_examples": 7721,
+        "class_counts": {
+          "Normal": 5984,
+          "Other/Anomaly": 1737
+        }
+      },
+      {
+        "client_id": "client_3",
+        "num_examples": 18250,
+        "class_counts": {
+          "Other/Anomaly": 13112,
+          "Normal": 5138
+        }
+      },
+      {
+        "client_id": "client_4",
+        "num_examples": 15148,
+        "class_counts": {
+          "Normal": 14984,
+          "Other/Anomaly": 164
+        }
+      }
+    ],
+    "federated_normalization_client_stats": [
+      {
+        "client_index": 0,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 1,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 2,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 3,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      },
+      {
+        "client_index": 4,
+        "inf_values_converted": 0,
+        "inf_rows_affected": 0,
+        "nan_values_initial": 0,
+        "nan_rows_initial": 0,
+        "total_nan_values_after_conversion": 0,
+        "total_rows_requiring_imputation": 0
+      }
+    ],
+    "val_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "test_sanitization_stats": {
+      "inf_values_converted": 0,
+      "inf_rows_affected": 0,
+      "nan_values_initial": 0,
+      "nan_rows_initial": 0,
+      "total_nan_values_after_conversion": 0,
+      "total_rows_requiring_imputation": 0
+    },
+    "round_communication_logs": [
+      {
+        "round": 1,
+        "clients_aggregated": 5,
+        "total_examples": 68346,
+        "client_examples": {
+          "client_3": 18250,
+          "client_0": 25526,
+          "client_4": 15148,
+          "client_1": 1701,
+          "client_2": 7721
+        },
+        "mean_client_train_loss": 0.508327165839213,
+        "download_payload_bytes": 203560,
+        "upload_payload_bytes": 203560,
+        "download_serialized_wire_bytes": 209960,
+        "upload_serialized_wire_bytes": 209960,
+        "total_payload_bytes": 407120,
+        "total_serialized_wire_bytes": 419920,
+        "protocol_framing_overhead_bytes": 12800,
+        "round_seconds": 7.951280700042844
+      }
+    ],
+    "val_round_history": [
+      {
+        "round": 0,
+        "val_accuracy": 0.7285158304407279,
+        "val_f1_macro": 0.5060741889337611,
+        "val_f1_weighted": 0.6627247054370216
+      },
+      {
+        "round": 1,
+        "val_accuracy": 0.3845587461870201,
+        "val_f1_macro": 0.3842916803020726,
+        "val_f1_weighted": 0.37823144282192567
+      }
+    ],
+    "final_test_metrics": {
+      "num_samples": 19212,
+      "accuracy": 0.6945658963148033,
+      "precision_macro": 0.6679324530250565,
+      "recall_macro": 0.7145010285174735,
+      "f1_macro": 0.6643535200097864,
+      "precision_weighted": 0.7725085542841135,
+      "recall_weighted": 0.6945658963148033,
+      "f1_weighted": 0.7125130122878042,
+      "roc_auc_macro": 0.7677905913132426,
+      "pr_auc_macro": 0.5200714538974276,
+      "auc_note": "Binary positive-class ROC-AUC and PR-AUC computed",
+      "per_class": {
+        "Normal": {
+          "precision": 0.8865998515219006,
+          "recall": 0.6728169014084507,
+          "f1": 0.7650544522741832,
+          "support": 14200
+        },
+        "Other/Anomaly": {
+          "precision": 0.4492650545282124,
+          "recall": 0.7561851556264965,
+          "f1": 0.5636525877453896,
+          "support": 5012
+        }
+      },
+      "confusion_matrix": [
+        [
+          9554,
+          4646
+        ],
+        [
+          1222,
+          3790
+        ]
+      ],
+      "class_names": [
+        "Normal",
+        "Other/Anomaly"
+      ]
+    },
+    "inference_latency": {
+      "single_event_trials": 200,
+      "median_ms": 0.8891000179573894,
+      "p95_ms": 1.3508649193681774,
+      "p99_ms": 1.5654660377185783,
+      "mean_ms": 0.9116120001999661,
+      "batch_size": 1024,
+      "batch_total_ms": 0.969399930909276,
+      "batch_throughput_samples_per_sec": 1056323.5743575
+    }
+  }
+}

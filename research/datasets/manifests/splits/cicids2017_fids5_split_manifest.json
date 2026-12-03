@@ -1,0 +1,249 @@
+{
+  "track_name": "cicids2017_fids5",
+  "group_col": "feature_hash",
+  "label_col": "fids_label",
+  "total_rows": 2830743,
+  "total_unique_groups": 2521664,
+  "pre_split_class_counts": {
+    "Normal": 2273097,
+    "Other/Anomaly": 541631,
+    "Brute Force": 15342,
+    "XSS": 652,
+    "SQL Injection": 21
+  },
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "generated_at_utc": "2026-12-03T11:42:01.272014+00:00",
+  "seed_audits": {
+    "42": {
+      "seed": 42,
+      "group_col": "feature_hash",
+      "label_col": "fids_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981523,
+          "unique_groups": 1682442,
+          "class_counts": {
+            "Normal": 1591310,
+            "Other/Anomaly": 379001,
+            "Brute Force": 10741,
+            "XSS": 456,
+            "SQL Injection": 15
+          }
+        },
+        "val": {
+          "rows": 283073,
+          "unique_groups": 280968,
+          "class_counts": {
+            "Normal": 227257,
+            "Other/Anomaly": 54215,
+            "Brute Force": 1534,
+            "XSS": 65,
+            "SQL Injection": 2
+          }
+        },
+        "test": {
+          "rows": 566147,
+          "unique_groups": 558254,
+          "class_counts": {
+            "Normal": 454530,
+            "Other/Anomaly": 108415,
+            "Brute Force": 3067,
+            "XSS": 131,
+            "SQL Injection": 4
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_fids5_seed_42.npz"
+    },
+    "123": {
+      "seed": 123,
+      "group_col": "feature_hash",
+      "label_col": "fids_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981521,
+          "unique_groups": 1682239,
+          "class_counts": {
+            "Normal": 1591326,
+            "Other/Anomaly": 378985,
+            "Brute Force": 10739,
+            "XSS": 456,
+            "SQL Injection": 15
+          }
+        },
+        "val": {
+          "rows": 283073,
+          "unique_groups": 281071,
+          "class_counts": {
+            "Normal": 227251,
+            "Other/Anomaly": 54221,
+            "Brute Force": 1534,
+            "XSS": 65,
+            "SQL Injection": 2
+          }
+        },
+        "test": {
+          "rows": 566149,
+          "unique_groups": 558354,
+          "class_counts": {
+            "Normal": 454520,
+            "Other/Anomaly": 108425,
+            "Brute Force": 3069,
+            "XSS": 131,
+            "SQL Injection": 4
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_fids5_seed_123.npz"
+    },
+    "456": {
+      "seed": 456,
+      "group_col": "feature_hash",
+      "label_col": "fids_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981520,
+          "unique_groups": 1682398,
+          "class_counts": {
+            "Normal": 1591305,
+            "Other/Anomaly": 379005,
+            "Brute Force": 10739,
+            "XSS": 456,
+            "SQL Injection": 15
+          }
+        },
+        "val": {
+          "rows": 283074,
+          "unique_groups": 280968,
+          "class_counts": {
+            "Normal": 227258,
+            "Other/Anomaly": 54215,
+            "Brute Force": 1534,
+            "XSS": 65,
+            "SQL Injection": 2
+          }
+        },
+        "test": {
+          "rows": 566149,
+          "unique_groups": 558298,
+          "class_counts": {
+            "Normal": 454534,
+            "Other/Anomaly": 108411,
+            "Brute Force": 3069,
+            "XSS": 131,
+            "SQL Injection": 4
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_fids5_seed_456.npz"
+    },
+    "789": {
+      "seed": 789,
+      "group_col": "feature_hash",
+      "label_col": "fids_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981520,
+          "unique_groups": 1681964,
+          "class_counts": {
+            "Normal": 1591316,
+            "Other/Anomaly": 378994,
+            "Brute Force": 10739,
+            "XSS": 456,
+            "SQL Injection": 15
+          }
+        },
+        "val": {
+          "rows": 283074,
+          "unique_groups": 281080,
+          "class_counts": {
+            "Normal": 227252,
+            "Other/Anomaly": 54221,
+            "Brute Force": 1534,
+            "XSS": 65,
+            "SQL Injection": 2
+          }
+        },
+        "test": {
+          "rows": 566149,
+          "unique_groups": 558620,
+          "class_counts": {
+            "Normal": 454529,
+            "Other/Anomaly": 108416,
+            "Brute Force": 3069,
+            "XSS": 131,
+            "SQL Injection": 4
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_fids5_seed_789.npz"
+    },
+    "1024": {
+      "seed": 1024,
+      "group_col": "feature_hash",
+      "label_col": "fids_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981520,
+          "unique_groups": 1682487,
+          "class_counts": {
+            "Normal": 1591312,
+            "Other/Anomaly": 378998,
+            "Brute Force": 10739,
+            "XSS": 456,
+            "SQL Injection": 15
+          }
+        },
+        "val": {
+          "rows": 283074,
+          "unique_groups": 280951,
+          "class_counts": {
+            "Normal": 227257,
+            "Other/Anomaly": 54216,
+            "Brute Force": 1534,
+            "XSS": 65,
+            "SQL Injection": 2
+          }
+        },
+        "test": {
+          "rows": 566149,
+          "unique_groups": 558226,
+          "class_counts": {
+            "Normal": 454528,
+            "Other/Anomaly": 108417,
+            "Brute Force": 3069,
+            "XSS": 131,
+            "SQL Injection": 4
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_fids5_seed_1024.npz"
+    }
+  }
+}

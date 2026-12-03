@@ -1,0 +1,201 @@
+{
+  "track_name": "csic2010_binary",
+  "group_col": "payload_hash",
+  "label_col": "fids_label",
+  "total_rows": 97065,
+  "total_unique_groups": 34604,
+  "pre_split_class_counts": {
+    "Normal": 72000,
+    "Other/Anomaly": 25065
+  },
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "generated_at_utc": "2026-12-03T11:37:33.362233+00:00",
+  "seed_audits": {
+    "42": {
+      "seed": 42,
+      "group_col": "payload_hash",
+      "label_col": "fids_label",
+      "total_rows": 97065,
+      "total_unique_groups": 34604,
+      "conflicted_label_groups": 0,
+      "splits": {
+        "train": {
+          "rows": 68346,
+          "unique_groups": 15326,
+          "class_counts": {
+            "Normal": 50800,
+            "Other/Anomaly": 17546
+          }
+        },
+        "val": {
+          "rows": 9507,
+          "unique_groups": 8996,
+          "class_counts": {
+            "Normal": 7000,
+            "Other/Anomaly": 2507
+          }
+        },
+        "test": {
+          "rows": 19212,
+          "unique_groups": 10282,
+          "class_counts": {
+            "Normal": 14200,
+            "Other/Anomaly": 5012
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/csic2010_binary_seed_42.npz"
+    },
+    "123": {
+      "seed": 123,
+      "group_col": "payload_hash",
+      "label_col": "fids_label",
+      "total_rows": 97065,
+      "total_unique_groups": 34604,
+      "conflicted_label_groups": 0,
+      "splits": {
+        "train": {
+          "rows": 67905,
+          "unique_groups": 14071,
+          "class_counts": {
+            "Normal": 50360,
+            "Other/Anomaly": 17545
+          }
+        },
+        "val": {
+          "rows": 8953,
+          "unique_groups": 8495,
+          "class_counts": {
+            "Normal": 6446,
+            "Other/Anomaly": 2507
+          }
+        },
+        "test": {
+          "rows": 20207,
+          "unique_groups": 12038,
+          "class_counts": {
+            "Normal": 15194,
+            "Other/Anomaly": 5013
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/csic2010_binary_seed_123.npz"
+    },
+    "456": {
+      "seed": 456,
+      "group_col": "payload_hash",
+      "label_col": "fids_label",
+      "total_rows": 97065,
+      "total_unique_groups": 34604,
+      "conflicted_label_groups": 0,
+      "splits": {
+        "train": {
+          "rows": 68326,
+          "unique_groups": 14404,
+          "class_counts": {
+            "Normal": 50720,
+            "Other/Anomaly": 17606
+          }
+        },
+        "val": {
+          "rows": 9341,
+          "unique_groups": 8818,
+          "class_counts": {
+            "Normal": 6865,
+            "Other/Anomaly": 2476
+          }
+        },
+        "test": {
+          "rows": 19398,
+          "unique_groups": 11382,
+          "class_counts": {
+            "Normal": 14415,
+            "Other/Anomaly": 4983
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/csic2010_binary_seed_456.npz"
+    },
+    "789": {
+      "seed": 789,
+      "group_col": "payload_hash",
+      "label_col": "fids_label",
+      "total_rows": 97065,
+      "total_unique_groups": 34604,
+      "conflicted_label_groups": 0,
+      "splits": {
+        "train": {
+          "rows": 68490,
+          "unique_groups": 15432,
+          "class_counts": {
+            "Normal": 50943,
+            "Other/Anomaly": 17547
+          }
+        },
+        "val": {
+          "rows": 9437,
+          "unique_groups": 8957,
+          "class_counts": {
+            "Normal": 6930,
+            "Other/Anomaly": 2507
+          }
+        },
+        "test": {
+          "rows": 19138,
+          "unique_groups": 10215,
+          "class_counts": {
+            "Normal": 14127,
+            "Other/Anomaly": 5011
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/csic2010_binary_seed_789.npz"
+    },
+    "1024": {
+      "seed": 1024,
+      "group_col": "payload_hash",
+      "label_col": "fids_label",
+      "total_rows": 97065,
+      "total_unique_groups": 34604,
+      "conflicted_label_groups": 0,
+      "splits": {
+        "train": {
+          "rows": 68205,
+          "unique_groups": 14284,
+          "class_counts": {
+            "Normal": 50659,
+            "Other/Anomaly": 17546
+          }
+        },
+        "val": {
+          "rows": 9577,
+          "unique_groups": 9094,
+          "class_counts": {
+            "Normal": 7071,
+            "Other/Anomaly": 2506
+          }
+        },
+        "test": {
+          "rows": 19283,
+          "unique_groups": 11226,
+          "class_counts": {
+            "Normal": 14270,
+            "Other/Anomaly": 5013
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/csic2010_binary_seed_1024.npz"
+    }
+  }
+}

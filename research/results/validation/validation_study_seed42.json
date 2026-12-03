@@ -1,0 +1,619 @@
+{
+  "generated_at_utc": "2026-12-03T16:25:37.776282+00:00",
+  "test_sets_touched": false,
+  "seed": 42,
+  "csic_feature_extraction_benchmark": {
+    "benchmark": "csic2010_10feature_http_extraction",
+    "trials": 2000,
+    "median_ms": 0.07770000956952572,
+    "p95_ms": 0.3365550015587359,
+    "p99_ms": 0.5027029861230403,
+    "mean_ms": 0.11774004995822906,
+    "throughput_requests_per_sec": 8410.736644003568
+  },
+  "csic2010_validation_tuning": {
+    "rf_trials": [
+      {
+        "class_weight": "None",
+        "max_depth": 16,
+        "train_seconds": 0.904,
+        "val_accuracy": 0.8574,
+        "val_f1_macro": 0.8162,
+        "val_roc_auc": 0.8925
+      },
+      {
+        "class_weight": "None",
+        "max_depth": 24,
+        "train_seconds": 1.065,
+        "val_accuracy": 0.8045,
+        "val_f1_macro": 0.7669,
+        "val_roc_auc": 0.8882
+      },
+      {
+        "class_weight": "None",
+        "max_depth": null,
+        "train_seconds": 1.1,
+        "val_accuracy": 0.7852,
+        "val_f1_macro": 0.7499,
+        "val_roc_auc": 0.8814
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 16,
+        "train_seconds": 1.027,
+        "val_accuracy": 0.5769,
+        "val_f1_macro": 0.5745,
+        "val_roc_auc": 0.8903
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 24,
+        "train_seconds": 1.077,
+        "val_accuracy": 0.6762,
+        "val_f1_macro": 0.661,
+        "val_roc_auc": 0.8836
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "train_seconds": 1.113,
+        "val_accuracy": 0.716,
+        "val_f1_macro": 0.6937,
+        "val_roc_auc": 0.877
+      }
+    ],
+    "lr_trials": [
+      {
+        "class_weight": "None",
+        "train_seconds": 0.075,
+        "val_accuracy": 0.4808,
+        "val_f1_macro": 0.4678,
+        "val_roc_auc": 0.6096
+      },
+      {
+        "class_weight": "balanced",
+        "train_seconds": 0.106,
+        "val_accuracy": 0.3694,
+        "val_f1_macro": 0.3665,
+        "val_roc_auc": 0.598
+      }
+    ],
+    "mlp_trials": [
+      {
+        "use_class_weights": false,
+        "lr": 0.001,
+        "best_epoch": 9,
+        "train_seconds": 14.368,
+        "val_accuracy": 0.8398,
+        "val_f1_macro": 0.7622,
+        "val_roc_auc": 0.7889
+      },
+      {
+        "use_class_weights": false,
+        "lr": 0.002,
+        "best_epoch": 10,
+        "train_seconds": 10.55,
+        "val_accuracy": 0.8127,
+        "val_f1_macro": 0.7508,
+        "val_roc_auc": 0.8087
+      },
+      {
+        "use_class_weights": true,
+        "lr": 0.001,
+        "best_epoch": 9,
+        "train_seconds": 10.457,
+        "val_accuracy": 0.4054,
+        "val_f1_macro": 0.3994,
+        "val_roc_auc": 0.7788
+      },
+      {
+        "use_class_weights": true,
+        "lr": 0.002,
+        "best_epoch": 5,
+        "train_seconds": 10.752,
+        "val_accuracy": 0.3952,
+        "val_f1_macro": 0.3882,
+        "val_roc_auc": 0.7737
+      }
+    ]
+  },
+  "solver_comparison": {
+    "cicids2017_fids5": [
+      {
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "tol": 0.0001,
+        "subset_rows": 200018,
+        "fit_seconds": 22.11,
+        "n_iter": [
+          489
+        ],
+        "converged": true,
+        "val_accuracy": 0.8994,
+        "val_f1_macro": 0.4788,
+        "val_f1_weighted": 0.9173
+      },
+      {
+        "solver": "lbfgs",
+        "max_iter": 300,
+        "tol": 0.001,
+        "subset_rows": 200018,
+        "fit_seconds": 6.23,
+        "n_iter": [
+          148
+        ],
+        "converged": true,
+        "val_accuracy": 0.8916,
+        "val_f1_macro": 0.4659,
+        "val_f1_weighted": 0.9123
+      },
+      {
+        "solver": "saga",
+        "max_iter": 30,
+        "tol": 0.001,
+        "subset_rows": 200018,
+        "fit_seconds": 13.17,
+        "n_iter": [
+          30
+        ],
+        "converged": false,
+        "val_accuracy": 0.6974,
+        "val_f1_macro": 0.3287,
+        "val_f1_weighted": 0.7747
+      }
+    ],
+    "cicids2017_native": [
+      {
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "tol": 0.0001,
+        "subset_rows": 200046,
+        "fit_seconds": 59.12,
+        "n_iter": [
+          500
+        ],
+        "converged": false,
+        "val_accuracy": 0.8362,
+        "val_f1_macro": 0.4435,
+        "val_f1_weighted": 0.8863
+      },
+      {
+        "solver": "lbfgs",
+        "max_iter": 300,
+        "tol": 0.001,
+        "subset_rows": 200046,
+        "fit_seconds": 16.21,
+        "n_iter": [
+          163
+        ],
+        "converged": true,
+        "val_accuracy": 0.8243,
+        "val_f1_macro": 0.4057,
+        "val_f1_weighted": 0.8771
+      },
+      {
+        "solver": "saga",
+        "max_iter": 30,
+        "tol": 0.001,
+        "subset_rows": 200046,
+        "fit_seconds": 31.21,
+        "n_iter": [
+          30
+        ],
+        "converged": false,
+        "val_accuracy": 0.5086,
+        "val_f1_macro": 0.2394,
+        "val_f1_weighted": 0.6092
+      }
+    ]
+  },
+  "full_validation_tuning": {
+    "cicids2017_fids5": {
+      "mlp_trials": [
+        {
+          "max_weight_cap": "None",
+          "lr": 0.001,
+          "best_epoch": 5,
+          "train_seconds_8ep": 194.26,
+          "val_accuracy": 0.9583,
+          "val_f1_macro": 0.5463,
+          "val_f1_weighted": 0.9621
+        },
+        {
+          "max_weight_cap": "None",
+          "lr": 0.002,
+          "best_epoch": 5,
+          "train_seconds_8ep": 195.41,
+          "val_accuracy": 0.9597,
+          "val_f1_macro": 0.5567,
+          "val_f1_weighted": 0.963
+        },
+        {
+          "max_weight_cap": "50.0",
+          "lr": 0.001,
+          "best_epoch": 2,
+          "train_seconds_8ep": 194.51,
+          "val_accuracy": 0.9656,
+          "val_f1_macro": 0.5674,
+          "val_f1_weighted": 0.968
+        },
+        {
+          "max_weight_cap": "50.0",
+          "lr": 0.002,
+          "best_epoch": 4,
+          "train_seconds_8ep": 196.17,
+          "val_accuracy": 0.9673,
+          "val_f1_macro": 0.5857,
+          "val_f1_weighted": 0.9697
+        },
+        {
+          "max_weight_cap": "200.0",
+          "lr": 0.001,
+          "best_epoch": 5,
+          "train_seconds_8ep": 196.03,
+          "val_accuracy": 0.9643,
+          "val_f1_macro": 0.5935,
+          "val_f1_weighted": 0.9674
+        },
+        {
+          "max_weight_cap": "200.0",
+          "lr": 0.002,
+          "best_epoch": 7,
+          "train_seconds_8ep": 195.0,
+          "val_accuracy": 0.9669,
+          "val_f1_macro": 0.5697,
+          "val_f1_weighted": 0.9694
+        }
+      ],
+      "rf_full_train": {
+        "n_estimators": 100,
+        "max_depth": 24,
+        "train_seconds": 106.84,
+        "val_accuracy": 0.9986,
+        "val_f1_macro": 0.8067,
+        "val_f1_weighted": 0.9987
+      }
+    },
+    "cicids2017_native": {
+      "mlp_trials": [
+        {
+          "max_weight_cap": "None",
+          "lr": 0.001,
+          "best_epoch": 8,
+          "train_seconds_8ep": 210.31,
+          "val_accuracy": 0.9112,
+          "val_f1_macro": 0.4983,
+          "val_f1_weighted": 0.9323
+        },
+        {
+          "max_weight_cap": "None",
+          "lr": 0.002,
+          "best_epoch": 5,
+          "train_seconds_8ep": 207.46,
+          "val_accuracy": 0.8799,
+          "val_f1_macro": 0.4438,
+          "val_f1_weighted": 0.9122
+        },
+        {
+          "max_weight_cap": "50.0",
+          "lr": 0.001,
+          "best_epoch": 6,
+          "train_seconds_8ep": 209.4,
+          "val_accuracy": 0.9404,
+          "val_f1_macro": 0.5965,
+          "val_f1_weighted": 0.953
+        },
+        {
+          "max_weight_cap": "50.0",
+          "lr": 0.002,
+          "best_epoch": 3,
+          "train_seconds_8ep": 206.87,
+          "val_accuracy": 0.9371,
+          "val_f1_macro": 0.586,
+          "val_f1_weighted": 0.951
+        },
+        {
+          "max_weight_cap": "200.0",
+          "lr": 0.001,
+          "best_epoch": 8,
+          "train_seconds_8ep": 208.13,
+          "val_accuracy": 0.9302,
+          "val_f1_macro": 0.5488,
+          "val_f1_weighted": 0.9445
+        },
+        {
+          "max_weight_cap": "200.0",
+          "lr": 0.002,
+          "best_epoch": 8,
+          "train_seconds_8ep": 207.07,
+          "val_accuracy": 0.9264,
+          "val_f1_macro": 0.5743,
+          "val_f1_weighted": 0.943
+        }
+      ],
+      "rf_full_train": {
+        "n_estimators": 100,
+        "max_depth": 24,
+        "train_seconds": 95.89,
+        "val_accuracy": 0.9957,
+        "val_f1_macro": 0.8117,
+        "val_f1_weighted": 0.9968
+      }
+    }
+  },
+  "minority_class_client_analysis": {
+    "iid": {
+      "client_total_examples": [
+        396310,
+        396307,
+        396304,
+        396301,
+        396300
+      ],
+      "rare_class_distribution": {
+        "Web Attack - Sql Injection": {
+          "per_client_train_counts": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "Heartbleed": {
+          "per_client_train_counts": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "Infiltration": {
+          "per_client_train_counts": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "Web Attack - XSS": {
+          "per_client_train_counts": [
+            92,
+            91,
+            91,
+            91,
+            91
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "Web Attack - Brute Force": {
+          "per_client_train_counts": [
+            211,
+            211,
+            211,
+            211,
+            211
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "FTP-Patator": {
+          "per_client_train_counts": [
+            1112,
+            1111,
+            1111,
+            1111,
+            1111
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "SSH-Patator": {
+          "per_client_train_counts": [
+            827,
+            827,
+            826,
+            826,
+            826
+          ],
+          "clients_with_zero_samples": 0
+        }
+      }
+    },
+    "dirichlet_0.5": {
+      "client_total_examples": [
+        262649,
+        69259,
+        919055,
+        169694,
+        560865
+      ],
+      "rare_class_distribution": {
+        "Web Attack - Sql Injection": {
+          "per_client_train_counts": [
+            0,
+            3,
+            11,
+            1,
+            0
+          ],
+          "clients_with_zero_samples": 2
+        },
+        "Heartbleed": {
+          "per_client_train_counts": [
+            5,
+            0,
+            0,
+            0,
+            3
+          ],
+          "clients_with_zero_samples": 3
+        },
+        "Infiltration": {
+          "per_client_train_counts": [
+            0,
+            13,
+            12,
+            0,
+            0
+          ],
+          "clients_with_zero_samples": 3
+        },
+        "Web Attack - XSS": {
+          "per_client_train_counts": [
+            2,
+            369,
+            39,
+            13,
+            33
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "Web Attack - Brute Force": {
+          "per_client_train_counts": [
+            18,
+            10,
+            218,
+            723,
+            86
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "FTP-Patator": {
+          "per_client_train_counts": [
+            671,
+            138,
+            4581,
+            161,
+            5
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "SSH-Patator": {
+          "per_client_train_counts": [
+            139,
+            401,
+            1949,
+            841,
+            802
+          ],
+          "clients_with_zero_samples": 0
+        }
+      }
+    },
+    "dirichlet_0.1": {
+      "client_total_examples": [
+        12364,
+        97969,
+        1742179,
+        11008,
+        118002
+      ],
+      "rare_class_distribution": {
+        "Web Attack - Sql Injection": {
+          "per_client_train_counts": [
+            2,
+            6,
+            0,
+            4,
+            3
+          ],
+          "clients_with_zero_samples": 1
+        },
+        "Heartbleed": {
+          "per_client_train_counts": [
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          "clients_with_zero_samples": 4
+        },
+        "Infiltration": {
+          "per_client_train_counts": [
+            0,
+            15,
+            0,
+            0,
+            10
+          ],
+          "clients_with_zero_samples": 3
+        },
+        "Web Attack - XSS": {
+          "per_client_train_counts": [
+            0,
+            0,
+            4,
+            3,
+            449
+          ],
+          "clients_with_zero_samples": 2
+        },
+        "Web Attack - Brute Force": {
+          "per_client_train_counts": [
+            21,
+            221,
+            810,
+            1,
+            2
+          ],
+          "clients_with_zero_samples": 0
+        },
+        "FTP-Patator": {
+          "per_client_train_counts": [
+            5531,
+            2,
+            12,
+            0,
+            11
+          ],
+          "clients_with_zero_samples": 1
+        },
+        "SSH-Patator": {
+          "per_client_train_counts": [
+            0,
+            0,
+            322,
+            1,
+            3809
+          ],
+          "clients_with_zero_samples": 2
+        }
+      }
+    }
+  },
+  "conflict_sensitivity_analysis": {
+    "train_conflicting_feature_hashes": 552,
+    "train_rows_in_conflicts": 6581,
+    "train_rows_total": 1981522,
+    "rf_with_all_train_rows": {
+      "n_estimators": 100,
+      "max_depth": 24,
+      "train_seconds": 95.89,
+      "val_accuracy": 0.9957,
+      "val_f1_macro": 0.8117,
+      "val_f1_weighted": 0.9968
+    },
+    "rf_excluding_conflicting_hashes_from_train": {
+      "val_accuracy": 0.9953,
+      "val_f1_macro": 0.8098,
+      "val_f1_weighted": 0.9966
+    },
+    "delta_accuracy": -0.00037,
+    "delta_f1_macro": -0.00194
+  },
+  "tabular_preprocessing_latency": {
+    "benchmark": "cicids2017_78feature_preprocessing_transform",
+    "single_trials": 1000,
+    "median_ms": 0.22315001115202904,
+    "p95_ms": 0.38723992765881116,
+    "p99_ms": 0.511279935017228,
+    "batch_size": 1024,
+    "batch_total_ms": 1.0454000439494848,
+    "batch_throughput_samples_per_sec": 979529.3255693426
+  }
+}

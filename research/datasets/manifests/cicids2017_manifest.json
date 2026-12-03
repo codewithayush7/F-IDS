@@ -1,0 +1,82 @@
+{
+  "dataset_id": "cicids_2017",
+  "title": "CICIDS2017 Intrusion Detection Evaluation Dataset (MachineLearningCSV)",
+  "official_origin": "Canadian Institute for Cybersecurity (CIC), University of New Brunswick (UNB) \u2014 https://www.unb.ca/cic/datasets/ids-2017.html",
+  "source_type": "unofficial_mirror",
+  "source_mirror_description": "Unofficial Hugging Face mirror of the original CICIDS2017 MachineLearningCSV.zip archive (used because legacy direct UNB link redirects to datasets index and cicresearch.ca gates downloads behind a registration form).",
+  "mirror_repository": "bencorn/CICIDS2017",
+  "mirror_revision": "811c007f08d693a8a8b4226c197c138391806ce6",
+  "mirror_file_path": "csvs/MachineLearningCSV.zip",
+  "download_url": "https://huggingface.co/datasets/bencorn/CICIDS2017/resolve/811c007f08d693a8a8b4226c197c138391806ce6/csvs/MachineLearningCSV.zip",
+  "retrieved_at_utc": "2026-12-03T11:26:34.362062+00:00",
+  "source_licence": "UNB CIC public research dataset license (free for academic/research use with citation)",
+  "expected_sha256": "c3f26274b36c837ccf28ffd2dbf4582941c30b3ee70a635c6e5b2f87c4727928",
+  "computed_sha256": "c3f26274b36c837ccf28ffd2dbf4582941c30b3ee70a635c6e5b2f87c4727928",
+  "sha256_verified": true,
+  "expected_size_bytes": 235102953,
+  "computed_size_bytes": 235102953,
+  "size_verified": true,
+  "archive_files": [
+    {
+      "url": "https://us.aws.cdn.hf.co/xet-bridge-us/69a842aca8886b2394b62cfb/58dbd93c0da7a98071dbdb7186c0460d1348ef927eb01bb80170bbdfcabafa4c?X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27MachineLearningCSV.zip%3B+filename%3D%22MachineLearningCSV.zip%22%3B&xip=ylv7GXu4zFw&user_id=public&response-content-type=application%2Fzip&Expires=1796300482&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjlhODQyYWNhODg4NmIyMzk0YjYyY2ZiLzU4ZGJkOTNjMGRhN2E5ODA3MWRiZGI3MTg2YzA0NjBkMTM0OGVmOTI3ZWIwMWJiODAxNzBiYmRmY2FiYWZhNGNcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TWFjaGluZUxlYXJuaW5nQ1NWLnppcCUzQitmaWxlbmFtZSUzRCUyMk1hY2hpbmVMZWFybmluZ0NTVi56aXAlMjIlM0ImeGlwPXlsdjdHWHU0ekZ3JnVzZXJfaWQ9cHVibGljJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnppcCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk2MzAwNDgyfX19XX0_&Signature=MEUCIEr03UEZ0A5HlQMN79%7ETIzGmv9NwVzC5bFfh4h8OSMv6AiEAvW46Ky0D4WiC8HVMH1VzZ-l9bdKy6WxCGAQy4O8lj5U_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "requested_url": "https://huggingface.co/datasets/bencorn/CICIDS2017/resolve/811c007f08d693a8a8b4226c197c138391806ce6/csvs/MachineLearningCSV.zip",
+      "retrieved_at_utc": "2026-12-03T11:26:34.362062+00:00",
+      "filename": "MachineLearningCSV.zip",
+      "size_bytes": 235102953,
+      "sha256": "c3f26274b36c837ccf28ffd2dbf4582941c30b3ee70a635c6e5b2f87c4727928",
+      "md5": "4f83860afbf29cac8163854095bf6cf7"
+    }
+  ],
+  "extracted_directory": "datasets/raw/cicids2017/csv",
+  "extracted_csv_files": [
+    {
+      "relative_path": "csv/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "filename": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "size_bytes": 77123859,
+      "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "filename": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "size_bytes": 76906168,
+      "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "filename": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "size_bytes": 58316725,
+      "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv",
+      "filename": "Monday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 176927918,
+      "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "filename": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "size_bytes": 83102436,
+      "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "filename": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "size_bytes": 52023263,
+      "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "filename": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 135078995,
+      "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851"
+    },
+    {
+      "relative_path": "csv/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv",
+      "filename": "Wednesday-workingHours.pcap_ISCX.csv",
+      "size_bytes": 225166395,
+      "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a"
+    }
+  ],
+  "manifest_generated_at_utc": "2026-12-03T11:26:39.667470+00:00"
+}

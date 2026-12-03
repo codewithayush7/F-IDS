@@ -1,0 +1,71 @@
+{
+  "total_raw_records": 97065,
+  "by_source_file": [
+    {
+      "source_file": "anomalousTrafficTest.txt",
+      "native_label": "anomalous",
+      "fids_label": "Other/Anomaly",
+      "count": 25065
+    },
+    {
+      "source_file": "normalTrafficTest.txt",
+      "native_label": "normal",
+      "fids_label": "Normal",
+      "count": 36000
+    },
+    {
+      "source_file": "normalTrafficTraining.txt",
+      "native_label": "normal",
+      "fids_label": "Normal",
+      "count": 36000
+    }
+  ],
+  "native_class_counts": {
+    "normal": 72000,
+    "anomalous": 25065
+  },
+  "fids_class_counts": {
+    "Normal": 72000,
+    "Other/Anomaly": 25065
+  },
+  "http_methods": {
+    "GET": 71088,
+    "POST": 25580,
+    "PUT": 397
+  },
+  "exact_request_duplicates": 0,
+  "normalized_payload_duplicates": 62461,
+  "unique_payload_hashes": 34604,
+  "conflicting_label_payload_hashes": 0,
+  "normal_train_vs_normal_test_payload_overlap": 626,
+  "supported_features_from_12": [
+    "url_length",
+    "query_parameter_count",
+    "special_character_count",
+    "sql_keyword_score",
+    "payload_entropy",
+    "http_method_code",
+    "ua_anomaly",
+    "body_length",
+    "has_script_tag",
+    "has_sql_operator_pattern"
+  ],
+  "unsupported_features_from_12": [
+    "ip_request_rate",
+    "failed_login_count"
+  ],
+  "header_keys_observed": [
+    "Accept",
+    "Accept-Charset",
+    "Accept-Encoding",
+    "Accept-Language",
+    "Cache-control",
+    "Connection",
+    "Content-Length",
+    "Content-Type",
+    "Cookie",
+    "Host",
+    "Pragma",
+    "User-Agent"
+  ]
+}

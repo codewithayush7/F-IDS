@@ -1,0 +1,44 @@
+{
+  "dataset_id": "csic_2010_http",
+  "title": "HTTP Dataset CSIC 2010",
+  "official_origin": "Information Security Institute of CSIC (Spanish National Research Council), originally http://www.isi.csic.es/dataset/",
+  "source_licence": "Public academic research dataset (CSIC; redistribute/cite original CSIC 2010 authors)",
+  "native_labels": [
+    "normal",
+    "anomalous"
+  ],
+  "label_granularity": "Binary only (normal vs anomalous); subtype labels are not annotated per request in raw files",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/normalTrafficTraining.txt",
+      "requested_url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/normalTrafficTraining.txt",
+      "retrieved_at_utc": "2026-12-03T11:12:29.585121+00:00",
+      "filename": "normalTrafficTraining.txt",
+      "size_bytes": 20148988,
+      "sha256": "d51de812d9201ef2b173b6ae3e3e740c309047ac85545c06c51d6fb1ddbc1e63",
+      "md5": "b2075710920974e032ea95ae49a58ea2",
+      "expected_original_label": "normal"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/normalTrafficTest.txt",
+      "requested_url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/normalTrafficTest.txt",
+      "retrieved_at_utc": "2026-12-03T11:12:55.795262+00:00",
+      "filename": "normalTrafficTest.txt",
+      "size_bytes": 20151204,
+      "sha256": "f05dfc312d5d14fd1ed8371de27a9e4deab3dc09265f5d7f9df2643df8385089",
+      "md5": "8918fc158ba7d8eaa4445fddc1d9f60f",
+      "expected_original_label": "normal"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/anomalousTrafficTest.txt",
+      "requested_url": "https://raw.githubusercontent.com/msudol/Web-Application-Attack-Datasets/master/OriginalDataSets/csic_2010/anomalousTrafficTest.txt",
+      "retrieved_at_utc": "2026-12-03T11:13:19.770920+00:00",
+      "filename": "anomalousTrafficTest.txt",
+      "size_bytes": 15734523,
+      "sha256": "12fa4f0d496ceb859bb2652abf7f0f0ed8c59e1d9ce501b8a9a0ef38a625c046",
+      "md5": "c1510bbd807e9c8a0bb94457279e9318",
+      "expected_original_label": "anomalous"
+    }
+  ],
+  "manifest_generated_at_utc": "2026-12-03T11:13:19.839737+00:00"
+}

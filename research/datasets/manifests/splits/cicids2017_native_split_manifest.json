@@ -1,0 +1,409 @@
+{
+  "track_name": "cicids2017_native",
+  "group_col": "feature_hash",
+  "label_col": "native_label",
+  "total_rows": 2830743,
+  "total_unique_groups": 2521664,
+  "pre_split_class_counts": {
+    "BENIGN": 2273097,
+    "DoS Hulk": 231073,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "Bot": 1966,
+    "Web Attack - Brute Force": 1507,
+    "Web Attack - XSS": 652,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "generated_at_utc": "2026-12-03T11:40:08.140127+00:00",
+  "seed_audits": {
+    "42": {
+      "seed": 42,
+      "group_col": "feature_hash",
+      "label_col": "native_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981522,
+          "unique_groups": 1687773,
+          "class_counts": {
+            "BENIGN": 1591240,
+            "DoS Hulk": 161722,
+            "PortScan": 111208,
+            "DDoS": 89618,
+            "DoS GoldenEye": 7205,
+            "FTP-Patator": 5556,
+            "SSH-Patator": 4132,
+            "DoS slowloris": 4057,
+            "DoS Slowhttptest": 3849,
+            "Bot": 1376,
+            "Web Attack - Brute Force": 1055,
+            "Web Attack - XSS": 456,
+            "Infiltration": 25,
+            "Web Attack - Sql Injection": 15,
+            "Heartbleed": 8
+          }
+        },
+        "val": {
+          "rows": 283073,
+          "unique_groups": 279817,
+          "class_counts": {
+            "BENIGN": 227274,
+            "DoS Hulk": 23121,
+            "PortScan": 15914,
+            "DDoS": 12803,
+            "DoS GoldenEye": 1029,
+            "FTP-Patator": 794,
+            "SSH-Patator": 588,
+            "DoS slowloris": 580,
+            "DoS Slowhttptest": 550,
+            "Bot": 197,
+            "Web Attack - Brute Force": 151,
+            "Web Attack - XSS": 65,
+            "Infiltration": 4,
+            "Web Attack - Sql Injection": 2,
+            "Heartbleed": 1
+          }
+        },
+        "test": {
+          "rows": 566148,
+          "unique_groups": 554074,
+          "class_counts": {
+            "BENIGN": 454583,
+            "DoS Hulk": 46230,
+            "PortScan": 31808,
+            "DDoS": 25606,
+            "DoS GoldenEye": 2059,
+            "FTP-Patator": 1588,
+            "SSH-Patator": 1177,
+            "DoS slowloris": 1159,
+            "DoS Slowhttptest": 1100,
+            "Bot": 393,
+            "Web Attack - Brute Force": 301,
+            "Web Attack - XSS": 131,
+            "Infiltration": 7,
+            "Web Attack - Sql Injection": 4,
+            "Heartbleed": 2
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_native_seed_42.npz"
+    },
+    "123": {
+      "seed": 123,
+      "group_col": "feature_hash",
+      "label_col": "native_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981520,
+          "unique_groups": 1687712,
+          "class_counts": {
+            "BENIGN": 1591248,
+            "DoS Hulk": 161723,
+            "PortScan": 111201,
+            "DDoS": 89618,
+            "DoS GoldenEye": 7205,
+            "FTP-Patator": 5557,
+            "SSH-Patator": 4128,
+            "DoS slowloris": 4056,
+            "DoS Slowhttptest": 3849,
+            "Bot": 1376,
+            "Web Attack - Brute Force": 1055,
+            "Web Attack - XSS": 456,
+            "Infiltration": 25,
+            "Web Attack - Sql Injection": 15,
+            "Heartbleed": 8
+          }
+        },
+        "val": {
+          "rows": 283075,
+          "unique_groups": 279672,
+          "class_counts": {
+            "BENIGN": 227272,
+            "DoS Hulk": 23120,
+            "PortScan": 15917,
+            "DDoS": 12803,
+            "DoS GoldenEye": 1029,
+            "FTP-Patator": 794,
+            "SSH-Patator": 590,
+            "DoS slowloris": 580,
+            "DoS Slowhttptest": 550,
+            "Bot": 197,
+            "Web Attack - Brute Force": 151,
+            "Web Attack - XSS": 65,
+            "Infiltration": 4,
+            "Web Attack - Sql Injection": 2,
+            "Heartbleed": 1
+          }
+        },
+        "test": {
+          "rows": 566148,
+          "unique_groups": 554280,
+          "class_counts": {
+            "BENIGN": 454577,
+            "DoS Hulk": 46230,
+            "PortScan": 31812,
+            "DDoS": 25606,
+            "DoS GoldenEye": 2059,
+            "FTP-Patator": 1587,
+            "SSH-Patator": 1179,
+            "DoS slowloris": 1160,
+            "DoS Slowhttptest": 1100,
+            "Bot": 393,
+            "Web Attack - Brute Force": 301,
+            "Web Attack - XSS": 131,
+            "Infiltration": 7,
+            "Web Attack - Sql Injection": 4,
+            "Heartbleed": 2
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_native_seed_123.npz"
+    },
+    "456": {
+      "seed": 456,
+      "group_col": "feature_hash",
+      "label_col": "native_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981517,
+          "unique_groups": 1687164,
+          "class_counts": {
+            "BENIGN": 1591250,
+            "DoS Hulk": 161723,
+            "PortScan": 111199,
+            "DDoS": 89618,
+            "DoS GoldenEye": 7205,
+            "FTP-Patator": 5556,
+            "SSH-Patator": 4126,
+            "DoS slowloris": 4056,
+            "DoS Slowhttptest": 3849,
+            "Bot": 1376,
+            "Web Attack - Brute Force": 1055,
+            "Web Attack - XSS": 456,
+            "Infiltration": 25,
+            "Web Attack - Sql Injection": 15,
+            "Heartbleed": 8
+          }
+        },
+        "val": {
+          "rows": 283075,
+          "unique_groups": 279859,
+          "class_counts": {
+            "BENIGN": 227271,
+            "DoS Hulk": 23119,
+            "PortScan": 15921,
+            "DDoS": 12803,
+            "DoS GoldenEye": 1029,
+            "FTP-Patator": 794,
+            "SSH-Patator": 588,
+            "DoS slowloris": 580,
+            "DoS Slowhttptest": 550,
+            "Bot": 197,
+            "Web Attack - Brute Force": 151,
+            "Web Attack - XSS": 65,
+            "Infiltration": 4,
+            "Web Attack - Sql Injection": 2,
+            "Heartbleed": 1
+          }
+        },
+        "test": {
+          "rows": 566151,
+          "unique_groups": 554641,
+          "class_counts": {
+            "BENIGN": 454576,
+            "DoS Hulk": 46231,
+            "PortScan": 31810,
+            "DDoS": 25606,
+            "DoS GoldenEye": 2059,
+            "FTP-Patator": 1588,
+            "SSH-Patator": 1183,
+            "DoS slowloris": 1160,
+            "DoS Slowhttptest": 1100,
+            "Bot": 393,
+            "Web Attack - Brute Force": 301,
+            "Web Attack - XSS": 131,
+            "Infiltration": 7,
+            "Web Attack - Sql Injection": 4,
+            "Heartbleed": 2
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_native_seed_456.npz"
+    },
+    "789": {
+      "seed": 789,
+      "group_col": "feature_hash",
+      "label_col": "native_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981536,
+          "unique_groups": 1690572,
+          "class_counts": {
+            "BENIGN": 1591255,
+            "DoS Hulk": 161729,
+            "PortScan": 111204,
+            "DDoS": 89618,
+            "DoS GoldenEye": 7205,
+            "FTP-Patator": 5557,
+            "SSH-Patator": 4128,
+            "DoS slowloris": 4056,
+            "DoS Slowhttptest": 3849,
+            "Bot": 1376,
+            "Web Attack - Brute Force": 1055,
+            "Web Attack - XSS": 456,
+            "Infiltration": 25,
+            "Web Attack - Sql Injection": 15,
+            "Heartbleed": 8
+          }
+        },
+        "val": {
+          "rows": 283068,
+          "unique_groups": 279700,
+          "class_counts": {
+            "BENIGN": 227272,
+            "DoS Hulk": 23115,
+            "PortScan": 15915,
+            "DDoS": 12803,
+            "DoS GoldenEye": 1029,
+            "FTP-Patator": 794,
+            "SSH-Patator": 590,
+            "DoS slowloris": 580,
+            "DoS Slowhttptest": 550,
+            "Bot": 197,
+            "Web Attack - Brute Force": 151,
+            "Web Attack - XSS": 65,
+            "Infiltration": 4,
+            "Web Attack - Sql Injection": 2,
+            "Heartbleed": 1
+          }
+        },
+        "test": {
+          "rows": 566139,
+          "unique_groups": 551392,
+          "class_counts": {
+            "BENIGN": 454570,
+            "DoS Hulk": 46229,
+            "PortScan": 31811,
+            "DDoS": 25606,
+            "DoS GoldenEye": 2059,
+            "FTP-Patator": 1587,
+            "SSH-Patator": 1179,
+            "DoS slowloris": 1160,
+            "DoS Slowhttptest": 1100,
+            "Bot": 393,
+            "Web Attack - Brute Force": 301,
+            "Web Attack - XSS": 131,
+            "Infiltration": 7,
+            "Web Attack - Sql Injection": 4,
+            "Heartbleed": 2
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_native_seed_789.npz"
+    },
+    "1024": {
+      "seed": 1024,
+      "group_col": "feature_hash",
+      "label_col": "native_label",
+      "total_rows": 2830743,
+      "total_unique_groups": 2521664,
+      "conflicted_label_groups": 698,
+      "splits": {
+        "train": {
+          "rows": 1981869,
+          "unique_groups": 1687911,
+          "class_counts": {
+            "BENIGN": 1591236,
+            "DoS Hulk": 162078,
+            "PortScan": 111206,
+            "DDoS": 89618,
+            "DoS GoldenEye": 7205,
+            "FTP-Patator": 5556,
+            "SSH-Patator": 4128,
+            "DoS slowloris": 4056,
+            "DoS Slowhttptest": 3851,
+            "Bot": 1376,
+            "Web Attack - Brute Force": 1055,
+            "Web Attack - XSS": 456,
+            "Infiltration": 25,
+            "Web Attack - Sql Injection": 15,
+            "Heartbleed": 8
+          }
+        },
+        "val": {
+          "rows": 282901,
+          "unique_groups": 279583,
+          "class_counts": {
+            "BENIGN": 227287,
+            "DoS Hulk": 22941,
+            "PortScan": 15908,
+            "DDoS": 12803,
+            "DoS GoldenEye": 1029,
+            "FTP-Patator": 794,
+            "SSH-Patator": 590,
+            "DoS slowloris": 580,
+            "DoS Slowhttptest": 549,
+            "Bot": 197,
+            "Web Attack - Brute Force": 151,
+            "Web Attack - XSS": 65,
+            "Infiltration": 4,
+            "Web Attack - Sql Injection": 2,
+            "Heartbleed": 1
+          }
+        },
+        "test": {
+          "rows": 565973,
+          "unique_groups": 554170,
+          "class_counts": {
+            "BENIGN": 454574,
+            "DoS Hulk": 46054,
+            "PortScan": 31816,
+            "DDoS": 25606,
+            "DoS GoldenEye": 2059,
+            "FTP-Patator": 1588,
+            "SSH-Patator": 1179,
+            "DoS slowloris": 1160,
+            "DoS Slowhttptest": 1099,
+            "Bot": 393,
+            "Web Attack - Brute Force": 301,
+            "Web Attack - XSS": 131,
+            "Infiltration": 7,
+            "Web Attack - Sql Injection": 4,
+            "Heartbleed": 2
+          }
+        }
+      },
+      "split_indices_file": "datasets/processed/splits/cicids2017_native_seed_1024.npz"
+    }
+  }
+}

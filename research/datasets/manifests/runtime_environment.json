@@ -1,0 +1,19 @@
+{
+  "recorded_at_utc": "2026-12-03T11:26:55.353525+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\vscode\\projects\\F-IDS\\research\\.venv\\Scripts\\python.exe",
+  "cpu_count_logical": 8,
+  "torch_version": "2.14.1+cu126",
+  "cuda_compiled_version": "12.6",
+  "cuda_available": true,
+  "gpu_count": 1,
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_total_vram_mib": 4095.56,
+  "flwr_version": "1.45.0",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.2.6",
+  "pandas_version": "3.1.2",
+  "scipy_version": "1.18.1",
+  "pyarrow_version": "26.0.1"
+}
